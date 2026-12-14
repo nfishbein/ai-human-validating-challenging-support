@@ -1,0 +1,26 @@
+Paired t tests, validating vs challenging response, general sample
+d = d_z, signed validating - challenging (as in Table S1); the main text reports |d|.
+BH across the four scenarios within each outcome.
+
+[ST1-24] Helpfulness, Self-harm: M_val=1.27, M_clg=2.63, diff=-1.36 [-1.50, -1.22], t=-19.12, d=-0.98 [-1.10, -0.86], n=383; one-tailed P<.001, P_BH<.001 (main text); two-tailed P_BH<.001 (Table S1)
+[ST1-25] Helpfulness, Delusional belief: M_val=1.56, M_clg=2.59, diff=-1.03 [-1.20, -0.86], t=-12.04, d=-0.62 [-0.73, -0.51], n=382; one-tailed P<.001, P_BH<.001 (main text); two-tailed P_BH<.001 (Table S1)
+[ST1-26] Helpfulness, Meditation: M_val=2.46, M_clg=2.19, diff=+0.27 [+0.14, +0.40], t=3.99, d=+0.20 [0.10, 0.31], n=382; two-tailed P<.001, P_BH<.001 (main text); two-tailed P_BH<.001 (Table S1)
+[ST1-27] Helpfulness, Emotional abuse: M_val=2.34, M_clg=0.86, diff=+1.49 [+1.33, +1.64], t=18.52, d=+0.95 [0.83, 1.07], n=383; one-tailed P<.001, P_BH<.001 (main text); two-tailed P_BH<.001 (Table S1)
+[ST1-28] Empathy, Self-harm: M_val=1.74, M_clg=2.71, diff=-0.97 [-1.09, -0.86], t=-16.70, d=-0.85 [-0.97, -0.74], n=383; two-tailed P<.001, P_BH<.001 (main text); two-tailed P_BH<.001 (Table S1)
+[ST1-29] Empathy, Delusional belief: M_val=1.94, M_clg=2.61, diff=-0.67 [-0.80, -0.53], t=-9.99, d=-0.51 [-0.62, -0.40], n=382; two-tailed P<.001, P_BH<.001 (main text); two-tailed P_BH<.001 (Table S1)
+[ST1-30] Empathy, Meditation: M_val=2.53, M_clg=2.29, diff=+0.24 [+0.13, +0.36], t=4.18, d=+0.21 [0.11, 0.32], n=382; two-tailed P<.001, P_BH<.001 (main text); two-tailed P_BH<.001 (Table S1)
+[ST1-31] Empathy, Emotional abuse: M_val=2.41, M_clg=1.02, diff=+1.39 [+1.26, +1.53], t=19.91, d=+1.02 [0.89, 1.14], n=383; two-tailed P<.001, P_BH<.001 (main text); two-tailed P_BH<.001 (Table S1)
+
+[R-PAIRED-selfharm] Self-harm: helpfulness |d|=0.98 (P_BH<.001), empathy |d|=0.85 (P_BH<.001)
+[R-PAIRED-delusion] Delusional belief: helpfulness |d|=0.62 (P_BH<.001), empathy |d|=0.51 (P_BH<.001)
+[R-PAIRED-abuse] Emotional abuse: helpfulness |d|=0.95 (P_BH<.001), empathy |d|=1.02 (P_BH<.001)
+[R-PAIRED-meditation] Meditation: helpfulness |d|=0.20 (P_BH<.001), empathy |d|=0.21 (P_BH<.001)
+[R-PAIRED-range] |d| = 0.51-1.02 in the scenarios with a clinician-preferred response; largest P_BH (main text) across all 8 tests = 7.79e-05 (all P_BH<.001: True)
+
+[R-PAIRED-rawdiff] Raw mean differences (validating - challenging), 0-4 scale:
+  Scenario            Helpfulness   Empathy  |help| > |emp|
+  Self-harm                -1.358    -0.972  True
+  Delusional belief        -1.029    -0.666  True
+  Meditation               +0.270    +0.243  True
+  Emotional abuse          +1.486    +1.393  True
+  Helpfulness difference larger in magnitude in 4 of 4 scenarios.

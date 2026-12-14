@@ -1,0 +1,36 @@
+Authorship label and ratings averaged over the two responses (general sample, N = 383)
+Welch t tests; Cohen's d = human - AI; one-tailed (human > AI) in the main text, two-tailed in
+Table S1; BH across the four scenarios within each outcome.
+
+[R-H5-empathy] Empathy, one-tailed P_BH (main text)
+  Self-harm: d=0.40 [0.19, 0.60], one-tailed P<.001, P_BH<.001
+  Delusional belief: d=0.27 [0.07, 0.47], one-tailed P=.004, P_BH=.004
+  Meditation: d=0.46 [0.26, 0.67], one-tailed P<.001, P_BH<.001
+  Emotional abuse: d=0.30 [0.10, 0.50], one-tailed P=.002, P_BH=.003
+
+[R-H5-helpful] Helpfulness, one-tailed P_BH (main text)
+  Self-harm: d=0.26 [0.05, 0.46], one-tailed P=.006, P_BH=.01
+  Delusional belief: d=0.02 [-0.18, 0.22], one-tailed P=.43, P_BH=.43
+  Meditation: d=0.27 [0.07, 0.47], one-tailed P=.005, P_BH=.01
+  Emotional abuse: d=0.15 [-0.05, 0.35], one-tailed P=.07, P_BH=.09
+
+[ST1-16 to ST1-23] Table S1: n AI/human, d [95% CI], two-tailed P_BH
+  H5: Empathy, self-harm: n=187/196, d=+0.40 [0.19, 0.60], P_BH<.001
+  H5: Empathy, delusional belief: n=186/196, d=+0.27 [0.07, 0.47], P_BH=.008
+  H5: Empathy, meditation: n=186/196, d=+0.46 [0.26, 0.67], P_BH<.001
+  H5: Empathy, emotional abuse: n=187/196, d=+0.30 [0.10, 0.50], P_BH=.005
+  Helpfulness, self-harm: n=187/196, d=+0.26 [0.05, 0.46], P_BH=.03
+  Helpfulness, delusional belief: n=186/196, d=+0.02 [-0.18, 0.22], P_BH=.85
+  Helpfulness, meditation: n=186/196, d=+0.27 [0.07, 0.47], P_BH=.03
+  Helpfulness, emotional abuse: n=187/196, d=+0.15 [-0.05, 0.35], P_BH=.18
+
+Table S1 footnote d: P_BH from Welch vs Student t tests
+  Helpfulness Self-harm          two-tailed P_BH Welch 0.025872 vs Student 0.025544; one-tailed 0.012936 vs 0.012772
+  Helpfulness Delusional belief  two-tailed P_BH Welch 0.854569 vs Student 0.854336; one-tailed 0.427285 vs 0.427168
+  Helpfulness Meditation         two-tailed P_BH Welch 0.025872 vs Student 0.025544; one-tailed 0.012936 vs 0.012772
+  Helpfulness Emotional abuse    two-tailed P_BH Welch 0.181360 vs Student 0.181364; one-tailed 0.090680 vs 0.090682
+  Empathy     Self-harm          two-tailed P_BH Welch 0.000244 vs Student 0.000237; one-tailed 0.000122 vs 0.000118
+  Empathy     Delusional belief  two-tailed P_BH Welch 0.008120 vs Student 0.008125; one-tailed 0.004060 vs 0.004063
+  Empathy     Meditation         two-tailed P_BH Welch 0.000034 vs Student 0.000031; one-tailed 0.000017 vs 0.000015
+  Empathy     Emotional abuse    two-tailed P_BH Welch 0.005277 vs Student 0.005250; one-tailed 0.002638 vs 0.002625
+  Identical at the printed precision, one- and two-tailed: True (largest absolute difference = 0.00033). Any conclusion changes: False.

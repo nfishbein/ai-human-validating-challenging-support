@@ -1,0 +1,57 @@
+Participant flow and exclusions (01_sample_flow.py)
+======================================================================
+Exclusions among completers are attributed to the first criterion met, in the order
+(a) opposite author -> (b) attention -> (c) incoherence -> (e) AI-generated text.
+
+General sample: 535 began, 502 completed, 383 retained (76.3% of completers)
+    (a) opposite author                        excluded (sequential) =  98   flagged (any order) =  98
+    (b) 2+ attention checks failed             excluded (sequential) =   0   flagged (any order) =   0
+    (c) incoherent open text (after review)    excluded (sequential) =   1   flagged (any order) =   1
+    (e) suspected AI-generated text            excluded (sequential) =  20   flagged (any order) =  30
+    completers meeting 2+ criteria = 10; total excluded = 119
+Mental health specialist sample: 52 began, 49 completed, 36 retained (73.5% of completers)
+    (a) opposite author                        excluded (sequential) =  12   flagged (any order) =  12
+    (b) 2+ attention checks failed             excluded (sequential) =   0   flagged (any order) =   0
+    (c) incoherent open text (after review)    excluded (sequential) =   0   flagged (any order) =   0
+    (e) suspected AI-generated text            excluded (sequential) =   1   flagged (any order) =   1
+    completers meeting 2+ criteria = 0; total excluded = 13
+Buddhist sample: 86 began, 82 completed, 68 retained (82.9% of completers)
+    (a) opposite author                        excluded (sequential) =  13   flagged (any order) =  13
+    (b) 2+ attention checks failed             excluded (sequential) =   0   flagged (any order) =   0
+    (c) incoherent open text (after review)    excluded (sequential) =   0   flagged (any order) =   0
+    (e) suspected AI-generated text            excluded (sequential) =   1   flagged (any order) =   1
+    completers meeting 2+ criteria = 0; total excluded = 14
+
+[R-FLOW-general]    Of 535 who initiated the survey, 502 completed it, and 383 remained.
+[R-FLOW-specialist] 52 began, 49 finished, 36 retained.
+[R-FLOW-buddhist]   86 began, 82 finished, 68 retained.
+[R-N-general]       General sample N = 383 (187 AI-labeled, 196 human-labeled).
+[R-EXC-a]           Criterion (a): 19.5% (N=98) of 502 completers.
+[R-EXC-c]           Criterion (c): 0.2% (N=1). The incoherence screen flagged 2 participants; an independent researcher confirmed 1.
+[R-EXC-e]           Criterion (e): 20 removed in the general sample (30 completers flagged; the other 10 had already been excluded under an earlier criterion, all under (a)).
+[R-EXC-specialist]  Specialist sample: 12 under (a), 1 under (e), leaving 36.
+[R-EXC-buddhist]    Buddhist sample: 13 under (a), 1 under (e), leaving 68 (82.9% of 82 completers).
+
+Attention checks
+  General sample: completers failing both checks = 0
+  Mental health specialist sample: completers failing both checks = 0
+  Buddhist sample: completers failing both checks = 0
+[R-EXC-attention]   Completers (all three samples) failing both checks: 0.
+
+[R-EXC-fast]        Fast completers (< 1/3 of median time): 2 (completers: 2), none excluded for speed.
+
+[R-EXC-a-bycond]    Criterion (a) by label: AI-labeled condition, 40/237, 16.9%; human-labeled condition, 58/265, 21.9%; chi2(1)=2.00, P=.16
+                    (Pearson, no continuity correction; smallest expected count 46.3.)
+
+[R-POOLED-N]        General + specialist N = 419; general + Buddhist N = 451 (meditation-scenario model n = 450).
+
+[R-MISSING]         Missing forced choices, general sample:
+participant_id          scenario authorship_label  ratings_present
+         P0654 Delusional belief               AI            False
+         P0119        Meditation               AI            False
+                    -> 2 participants, at most 1 vignette each.
+[R-MISSING]         Did not report household income: general sample 13.
+
+Table S5 footnote counts (general sample)
+  Excluded only for AI-generated text (put back in the n = 403 column): 20
+  Named the opposite author: 98; of these also met another criterion: 10; put back in the n = 471 column: 88

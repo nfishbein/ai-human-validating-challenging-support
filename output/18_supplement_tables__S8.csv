@@ -1,0 +1,5 @@
+result_id,model,n,estimate,ci_95,p
+ST8-01,Men vs all other participants,419,OR = 0.37,"[0.22, 0.63]",<.001
+ST8-02,Adjusted for race^a,417,OR = 0.36,"[0.21, 0.61]",<.001
+ST8-03,Adjusted for sexual orientation^b,419,OR = 0.39,"[0.23, 0.67]",<.001
+ST8-04,Men × authorship label interaction,419,OR = 0.83,"[0.28, 2.47]",.74

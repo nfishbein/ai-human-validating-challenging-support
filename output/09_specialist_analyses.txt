@@ -1,0 +1,45 @@
+Mental health specialist analyses (general + specialist samples, N=419; specialists=36)
+
+Cell counts (rows: 0 = general, 1 = specialist; columns: 0 = other response, 1 = clinician-preferred response)
+  Self-harm:
+    chose_preferred  0.0  1.0
+    specialist               
+    0                 48  335
+    1                  9   27
+  Delusional belief:
+    chose_preferred  0.0  1.0
+    specialist               
+    0                 80  302
+    1                 10   26
+  Emotional abuse:
+    chose_preferred  0.0  1.0
+    specialist               
+    0                 66  317
+    1                  4   32
+
+[R-SPEC-main] Specialist vs general sample, choosing the clinician-preferred response (logistic, OR; predicted OR > 1)
+  Self-harm          n=419  OR 0.43 [0.19, 0.97]  one-tailed P_BH=.98 (main text); two-tailed P_BH=.13 (Table S2)
+  Delusional belief  n=418  OR 0.69 [0.32, 1.49]  one-tailed P_BH=.98 (main text); two-tailed P_BH=.35 (Table S2)
+  Emotional abuse    n=419  OR 1.67 [0.57, 4.87]  one-tailed P_BH=.53 (main text); two-tailed P_BH=.35 (Table S2)
+  Main text: ORs 0.43-1.67; all P_BH >= .53 (one-tailed)
+
+[R-SPEC-xlabel] Specialist x authorship label interaction on choosing the clinician-preferred response (logistic, OR; predicted OR > 1)
+  Self-harm          n=419  OR 0.79 [0.15, 4.29]  one-tailed P_BH=.61 (main text); two-tailed P_BH=.78 (Table S2)
+  Delusional belief  n=418  OR 0.80 [0.17, 3.82]  one-tailed P_BH=.61 (main text); two-tailed P_BH=.78 (Table S2)
+  Emotional abuse    n=419  Not estimated (complete separation)
+  Emotional abuse cell: specialists, human label: 21/21 chose validating; specialists, AI label: 11/15
+
+Table S2  Specialist x response type, pooled logistic model of choosing the validating response (as preregistered)
+  n=419 (36 specialists; 1256 person-scenario rows)  OR=0.93 [0.25, 3.38]  P=.91 (two-tailed; single test, no BH)
+
+Table S2  Specialist x response type on ratings (OLS; b = how much larger the specialists' validating-minus-challenging gap is; two-tailed P_BH)
+  Helpfulness:
+    Self-harm          n=419  b=+0.55 [0.03, 1.07]  P_BH=.07
+    Delusional belief  n=418  b=+0.50 [-0.07, 1.07]  P_BH=.09
+    Meditation         n=418  b=+0.79 [0.36, 1.22]  P_BH=.001
+    Emotional abuse    n=419  b=+0.49 [-0.01, 0.98]  P_BH=.07
+  Empathy:
+    Self-harm          n=419  b=+0.42 [0.00, 0.83]  P_BH=.08
+    Delusional belief  n=418  b=+0.40 [-0.09, 0.89]  P_BH=.11
+    Meditation         n=418  b=+0.54 [0.18, 0.91]  P_BH=.02
+    Emotional abuse    n=419  b=+0.40 [-0.01, 0.82]  P_BH=.08

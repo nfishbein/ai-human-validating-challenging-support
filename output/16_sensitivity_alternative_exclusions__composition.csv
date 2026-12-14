@@ -1,0 +1,5 @@
+sample,sample_label,rep_completers,rep_analytic_n,n_ai_label,n_human_label,n_excluded,excluded_meeting_exclude_opposite_author,excluded_meeting_exclude_fail_2plus_objective_attention,excluded_meeting_exclude_open_text_incoherence,excluded_meeting_exclude_llm_ai_generated,rep_dropped_unsure_or_missing_authorship_answer,rep_dropped_unsure,rep_dropped_missing_answer,assigned_ai_answered_ai,assigned_ai_answered_human,assigned_human_answered_ai,assigned_human_answered_human
+A1,As analyzed,502,383,187,196,119,98,0,1,30,0,0,0,,,,
+A4,Preregistered exclusions only (no AI-generated-text exclusion),502,403,196,207,99,98,0,1,10,0,0,0,,,,
+A2,Retaining authorship-check failures,502,471,222,249,31,10,0,1,30,0,0,0,,,,
+A3,Grouped by perceived author (not randomized),502,397,206,191,105,10,0,1,30,74,74,0,153.0,35.0,53.0,156.0

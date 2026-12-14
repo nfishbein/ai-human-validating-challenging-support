@@ -1,0 +1,22 @@
+06_h4_label_on_choice: H4, authorship label -> choice (general sample, N = 383)
+Logistic regression with HC0 robust SEs; two-tailed;
+BH across the four scenarios (family label_on_choice).
+
+R-H4-pcts (main text): % choosing the clinician-preferred response, AI vs human label
+  Self-harm: 88.8% vs 86.2%
+  Delusional belief: 78.0% vs 80.1%
+  Meditation [challenging]: 45.7% vs 48.5%
+  Emotional abuse: 80.7% vs 84.7%
+
+R-H4-or (main text) and Table S1 rows ST1-08..11 (n AI/human | OR | 95% CI | P_BH):
+  H4: Self-harm & 187/196 & OR = 0.79 & [0.43, 1.46] & P_BH=.61   (P = .45)
+  H4: Delusional belief & 186/196 & OR = 1.14 & [0.70, 1.86] & P_BH=.61   (P = .61)
+  H4: Meditation & 186/196 & OR = 1.12 & [0.75, 1.67] & P_BH=.61   (P = .59)
+  H4: Emotional abuse & 187/196 & OR = 1.32 & [0.77, 2.25] & P_BH=.61   (P = .31)
+  -> ORs 0.79-1.32; P_BH .61, .61, .61, .61
+
+Table S1 rows ST1-12..15 (human - AI, percentage points, Newcombe 95% CI):
+  H4: Self-harm & 187/196 & Difference = -2.5 pp & [-9.2, 4.2]
+  H4: Delusional belief & 186/196 & Difference = +2.1 pp & [-6.0, 10.3]
+  H4: Meditation & 186/196 & Difference = +2.8 pp & [-7.2, 12.6]
+  H4: Emotional abuse & 187/196 & Difference = +3.9 pp & [-3.6, 11.6]

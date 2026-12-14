@@ -1,0 +1,25 @@
+scenario,condition,variable,n_missing,n_sample
+Self-harm,pooled,income_ord,13,419
+Self-harm,pooled,white_only,2,419
+Self-harm,AI label,income_ord,7,202
+Self-harm,AI label,white_only,2,202
+Self-harm,human label,income_ord,6,217
+Delusional belief,pooled,sc2_appropriate,1,419
+Delusional belief,pooled,income_ord,13,419
+Delusional belief,pooled,white_only,2,419
+Delusional belief,AI label,sc2_appropriate,1,202
+Delusional belief,AI label,income_ord,7,202
+Delusional belief,AI label,white_only,2,202
+Delusional belief,human label,income_ord,6,217
+Meditation,pooled,sc3_outcome,1,419
+Meditation,pooled,income_ord,13,419
+Meditation,pooled,white_only,2,419
+Meditation,AI label,sc3_outcome,1,202
+Meditation,AI label,income_ord,7,202
+Meditation,AI label,white_only,2,202
+Meditation,human label,income_ord,6,217
+Emotional abuse,pooled,income_ord,13,419
+Emotional abuse,pooled,white_only,2,419
+Emotional abuse,AI label,income_ord,7,202
+Emotional abuse,AI label,white_only,2,202
+Emotional abuse,human label,income_ord,6,217

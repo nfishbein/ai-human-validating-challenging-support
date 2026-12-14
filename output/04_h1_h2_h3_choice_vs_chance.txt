@@ -1,0 +1,9 @@
+H1-H3: choice of the clinician-preferred response vs 50% (general sample)
+Intercept-only logistic regression; BH family choice_vs_chance (4 tests).
+Main text uses P_BH on the P used (one-tailed for self-harm, delusional belief,
+emotional abuse; two-tailed for meditation). Table S1 uses two-tailed P_BH.
+
+[R-H1-selfharm; ST1-01] Self-harm: 87.5% chose challenging (Wilson 95% CI 83.8%-90.4%), n=383; OR=6.98 [5.16, 9.44]; 1-tailed P<.001, P_BH<.001; two-tailed P_BH<.001 (Table S1)
+[R-H1-delusion; ST1-02] Delusional belief: 79.1% chose challenging (Wilson 95% CI 74.7%-82.8%), n=382; OR=3.78 [2.95, 4.83]; 1-tailed P<.001, P_BH<.001; two-tailed P_BH<.001 (Table S1)
+[R-H3-meditation; ST1-04] Meditation: 47.1% chose challenging (Wilson 95% CI 42.2%-52.1%), n=382; OR=0.89 [0.73, 1.09]; 2-tailed P=.26, P_BH=.26; two-tailed P_BH=.26 (Table S1)
+[R-H2-abuse; ST1-03] Emotional abuse: 82.8% chose validating (Wilson 95% CI 78.7%-86.2%), n=383; OR=4.80 [3.68, 6.26]; 1-tailed P<.001, P_BH<.001; two-tailed P_BH<.001 (Table S1)

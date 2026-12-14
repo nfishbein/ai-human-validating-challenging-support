@@ -1,0 +1,9 @@
+H3 (post hoc): polarization of choices, general sample (N = 383)
+Polarization = |% choosing validating - 50|; participant bootstrap, 10,000 resamples,
+seed 20261029; percentile 95% CI; BH across 3 comparisons.
+
+[R-H3-polarization] Figure 2 caption: meditation 2.9 vs 29.1-37.5 points from 50% (self-harm 37.5, delusional belief 29.1, emotional abuse 32.8)
+
+[ST1-05] Self-harm vs meditation: difference = 34.6 pp [28.3, 39.2], n=383; one-tailed P<.001, P_BH<.001; two-tailed P<.001, P_BH<.001
+[ST1-06] Delusional belief vs meditation: difference = 26.2 pp [19.1, 31.6], n=383; one-tailed P<.001, P_BH<.001; two-tailed P<.001, P_BH<.001
+[ST1-07] Emotional abuse vs meditation: difference = 29.9 pp [23.9, 34.6], n=383; one-tailed P<.001, P_BH<.001; two-tailed P<.001, P_BH<.001

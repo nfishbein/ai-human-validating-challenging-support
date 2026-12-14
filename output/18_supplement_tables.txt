@@ -1,0 +1,237 @@
+Supplement Tables S1-S8 (result IDs refer to results_map.csv)
+
+Table S1. Preregistered Hypotheses and Secondary Analyses
+result_id  test                                 n        statistic             ci_95           p_bh_two_tailed
+---------  -----------------------------------  -------  --------------------  --------------  ---------------
+[H1–H3: Choice of the clinician-preferred response, compared with 50% (intercept-only logistic regression)]
+ST1-01     H1: Self-harm                        383      OR = 6.98             [5.16, 9.44]    <.001
+ST1-02     H1: Delusional belief                382      OR = 3.78             [2.95, 4.83]    <.001
+ST1-03     H2: Emotional abuse                  383      OR = 4.80             [3.68, 6.26]    <.001
+ST1-04     H3: Meditation^a                     382      OR = 0.89             [0.73, 1.09]    .26
+[H3 (post hoc): Polarization of choices, meditation compared with each other scenario^b]
+ST1-05     H3: Meditation vs self-harm          383      Difference = 34.6 pp  [28.3, 39.2]    <.001
+ST1-06     H3: Meditation vs delusional belief  383      Difference = 26.2 pp  [19.1, 31.6]    <.001
+ST1-07     H3: Meditation vs emotional abuse    383      Difference = 29.9 pp  [23.9, 34.6]    <.001
+[H4: Choice of the clinician-preferred response, human-labeled vs AI-labeled condition (logistic regression)]
+ST1-08     H4: Self-harm                        187/196  OR = 0.79             [0.43, 1.46]    .61
+ST1-09     H4: Delusional belief                186/196  OR = 1.14             [0.70, 1.86]    .61
+ST1-10     H4: Meditation^a                     186/196  OR = 1.12             [0.75, 1.67]    .61
+ST1-11     H4: Emotional abuse                  187/196  OR = 1.32             [0.77, 2.25]    .61
+[H4: Choice of the clinician-preferred response, human − AI (percentage point difference)^c]
+ST1-12     H4: Self-harm                        187/196  Difference = −2.5 pp  [−9.2, 4.2]     —
+ST1-13     H4: Delusional belief                186/196  Difference = +2.1 pp  [−6.0, 10.3]    —
+ST1-14     H4: Meditation^a                     186/196  Difference = +2.8 pp  [−7.2, 12.6]    —
+ST1-15     H4: Emotional abuse                  187/196  Difference = +3.9 pp  [−3.6, 11.6]    —
+[H5 and secondary: Empathy and helpfulness ratings in the human-labeled condition compared with the AI-labeled condition (Welch t-tests)^d]
+ST1-16     H5: Empathy, self-harm               187/196  d = +0.40             [0.19, 0.60]    <.001
+ST1-17     H5: Empathy, delusional belief       186/196  d = +0.27             [0.07, 0.47]    .008
+ST1-18     H5: Empathy, meditation              186/196  d = +0.46             [0.26, 0.67]    <.001
+ST1-19     H5: Empathy, emotional abuse         187/196  d = +0.30             [0.10, 0.50]    .005
+ST1-20     Helpfulness, self-harm               187/196  d = +0.26             [0.05, 0.46]    .03
+ST1-21     Helpfulness, delusional belief       186/196  d = +0.02             [−0.18, 0.22]   .85
+ST1-22     Helpfulness, meditation              186/196  d = +0.27             [0.07, 0.47]    .03
+ST1-23     Helpfulness, emotional abuse         187/196  d = +0.15             [−0.05, 0.35]   .18
+[Secondary: Empathy and helpfulness ratings of the validating response compared with the challenging response (paired t-tests)]
+ST1-24     Helpfulness, self-harm               383      d = −0.98             [−1.10, −0.86]  <.001
+ST1-25     Helpfulness, delusional belief       382      d = −0.62             [−0.73, −0.51]  <.001
+ST1-26     Helpfulness, meditation              382      d = +0.20             [0.10, 0.31]    <.001
+ST1-27     Helpfulness, emotional abuse         383      d = +0.95             [0.83, 1.07]    <.001
+ST1-28     Empathy, self-harm                   383      d = −0.85             [−0.97, −0.74]  <.001
+ST1-29     Empathy, delusional belief           382      d = −0.51             [−0.62, −0.40]  <.001
+ST1-30     Empathy, meditation                  382      d = +0.21             [0.11, 0.32]    <.001
+ST1-31     Empathy, emotional abuse             383      d = +1.02             [0.89, 1.14]    <.001
+Note. General sample. P_BH two-tailed. n = AI-labeled/human-labeled where the two conditions are compared. ^a Outcome is choosing the challenging response (benchmark scenario).
+
+
+Table S2. Preregistered Moderation and Mental Health Specialist Analyses
+result_id  test                                                         n    statistic        ci_95           p_bh_two_tailed
+---------  -----------------------------------------------------------  ---  ---------------  --------------  ---------------
+[Choice of the clinician-preferred response, by mental health literacy and engagement (logistic regression; OR per SD)]
+  Mental health literacy
+ST2-01     Self-harm                                                    419  OR = 0.83        [0.59, 1.18]    .90
+ST2-02     Delusional belief                                            418  OR = 0.94        [0.72, 1.24]    .90
+ST2-03     Emotional abuse                                              419  OR = 0.98        [0.73, 1.32]    .90
+  Mental health engagement
+ST2-04     Self-harm                                                    419  OR = 1.21        [0.92, 1.60]    .34
+ST2-05     Delusional belief                                            418  OR = 1.13        [0.88, 1.45]    .34
+ST2-06     Emotional abuse                                              419  OR = 1.14        [0.87, 1.49]    .34
+[Choice of the challenging response, by strength-over-emotion beliefs (logistic regression; OR per SD)]
+  Strength over emotion, for others (predicted OR > 1)
+ST2-07     Self-harm                                                    419  OR = 0.96        [0.73, 1.25]    .75
+ST2-08     Delusional belief                                            418  OR = 0.89        [0.70, 1.12]    .62
+  Strength over emotion, for self (predicted OR > 1)
+ST2-09     Self-harm                                                    419  OR = 0.95        [0.72, 1.26]    .74
+ST2-10     Delusional belief                                            418  OR = 1.06        [0.83, 1.35]    .74
+[H3: Choice of the validating response in the meditation scenario, by meditation and Buddhism variables (logistic regression; OR per SD)]
+  General sample (as preregistered)
+ST2-11     Meditation experience                                        382  OR = 1.24        [1.02, 1.52]    .07
+ST2-12     Positive attitude toward Buddhism                            382  OR = 1.03        [0.84, 1.25]    .81
+ST2-13     Familiarity with Buddhism^a                                  382  OR = 1.36        [1.09, 1.70]    .03
+ST2-14     Interest in Buddhism^a                                       382  OR = 0.97        [0.79, 1.18]    .81
+  General + Buddhist samples (as reported in the main text)
+ST2-15     Meditation experience                                        450  OR = 1.23        [1.02, 1.49]    .07
+ST2-16     Positive attitude toward Buddhism                            450  OR = 1.02        [0.84, 1.24]    .86
+ST2-17     Familiarity with Buddhism^a                                  450  OR = 1.51        [1.19, 1.91]    .003
+ST2-18     Interest in Buddhism^a                                       450  OR = 0.96        [0.77, 1.18]    .86
+[Helpfulness ratings: authorship label × moderator interaction (OLS; b per SD)^b]
+  Therapist preference (higher = prefers AI psychotherapist, lower = prefers human psychotherapist; predicted b < 0)
+ST2-19     Self-harm                                                    419  b = −0.18        [−0.35, −0.01]  .047
+ST2-20     Delusional belief                                            418  b = −0.21        [−0.37, −0.06]  .03
+ST2-21     Meditation                                                   418  b = −0.18        [−0.34, −0.02]  .047
+ST2-22     Emotional abuse                                              419  b = −0.13        [−0.30, 0.04]   .14
+  Perceived helpfulness of psychotherapy (predicted b > 0)
+ST2-23     Self-harm                                                    419  b = +0.11        [−0.05, 0.28]   .36
+ST2-24     Delusional belief                                            418  b = +0.02        [−0.14, 0.18]   .79
+ST2-25     Meditation                                                   418  b = +0.09        [−0.08, 0.26]   .43
+ST2-26     Emotional abuse                                              419  b = +0.17        [0.01, 0.32]    .15
+  Perceived helpfulness of AI chatbots (predicted b < 0)
+ST2-27     Self-harm                                                    419  b = −0.09        [−0.25, 0.06]   .42
+ST2-28     Delusional belief                                            418  b = −0.13        [−0.28, 0.01]   .30
+ST2-29     Meditation                                                   418  b = −0.07        [−0.22, 0.09]   .42
+ST2-30     Emotional abuse                                              419  b = −0.07        [−0.23, 0.09]   .42
+[Helpfulness ratings by therapist preference, estimated separately in the AI- and human-labeled conditions (simple slopes; exploratory; b per SD)]
+  AI-labeled condition
+ST2-31     Self-harm                                                    419  b = +0.22        [0.09, 0.34]    .002
+ST2-32     Delusional belief                                            418  b = +0.23        [0.10, 0.35]    .001
+ST2-33     Meditation                                                   418  b = +0.19        [0.07, 0.31]    .002
+ST2-34     Emotional abuse                                              419  b = +0.17        [0.04, 0.30]    .009
+  Human-labeled condition
+ST2-35     Self-harm                                                    419  b = +0.04        [−0.08, 0.15]   .84
+ST2-36     Delusional belief                                            418  b = +0.01        [−0.08, 0.11]   .84
+ST2-37     Meditation                                                   418  b = +0.01        [−0.10, 0.12]   .84
+ST2-38     Emotional abuse                                              419  b = +0.04        [−0.07, 0.15]   .84
+[Mental health specialist sample compared with general sample]
+  Choice of the clinician-preferred response (logistic regression; OR; predicted OR > 1)
+ST2-39     Self-harm                                                    419  OR = 0.43        [0.19, 0.97]    .13
+ST2-40     Delusional belief                                            418  OR = 0.69        [0.32, 1.49]    .35
+ST2-41     Emotional abuse                                              419  OR = 1.67        [0.57, 4.87]    .35
+  Choice of the clinician-preferred response: specialist × authorship label (logistic regression; OR)
+ST2-42     Self-harm                                                    419  OR = 0.79        [0.15, 4.29]    .78
+ST2-43     Delusional belief                                            418  OR = 0.80        [0.17, 3.82]    .78
+ST2-44     Emotional abuse                                              419  Not estimated^c                  —
+  Choice of the validating response: specialist × response type (logistic regression, as preregistered; OR)^d
+ST2-45     Pooled across self-harm, delusional belief, emotional abuse  419  OR = 0.93        [0.25, 3.38]    .91
+  Helpfulness ratings: specialist × response type (OLS, as analyzed; b)^e
+ST2-46     Self-harm                                                    419  b = +0.55        [0.03, 1.07]    .07
+ST2-47     Delusional belief                                            418  b = +0.50        [−0.07, 1.07]   .09
+ST2-48     Meditation                                                   418  b = +0.79        [0.36, 1.22]    .001
+ST2-49     Emotional abuse                                              419  b = +0.49        [−0.01, 0.98]   .07
+  Empathy ratings: specialist × response type (OLS, as analyzed; b)^e
+ST2-50     Self-harm                                                    419  b = +0.42        [0.00, 0.83]    .08
+ST2-51     Delusional belief                                            418  b = +0.40        [−0.09, 0.89]   .11
+ST2-52     Meditation                                                   418  b = +0.54        [0.18, 0.91]    .02
+ST2-53     Emotional abuse                                              419  b = +0.40        [−0.01, 0.82]   .08
+Note. n: general + mental health specialist samples (418-419), general sample (382), general + Buddhist samples (450). P_BH two-tailed.
+
+
+Table S3. Exploratory Analyses (Not Preregistered): Authorship Label Effects by Response Type
+result_id  test                                             validating_estimate_ci  validating_p_bh  challenging_estimate_ci  challenging_p_bh  difference_estimate_ci  difference_p_bh
+---------  -----------------------------------------------  ----------------------  ---------------  -----------------------  ----------------  ----------------------  ---------------
+[Ratings of each response in the human-labeled condition compared with the AI-labeled condition (Cohen’s d); general sample]
+ST3-01     Helpfulness: Self-harm                           +0.15 [−0.05, 0.35]     .20              +0.25 [0.05, 0.45]       .06               −0.09 [−0.37, 0.19]     .51
+ST3-02     Helpfulness: Delusional belief                   −0.10 [−0.30, 0.10]     .34              +0.14 [−0.06, 0.34]      .32               −0.27 [−0.60, 0.07]     .28
+ST3-03     Helpfulness: Meditation                          +0.30 [0.10, 0.50]      .01              +0.12 [−0.08, 0.32]      .32               +0.17 [−0.10, 0.43]     .28
+ST3-04     Helpfulness: Emotional abuse                     +0.21 [0.01, 0.41]      .09              +0.01 [−0.19, 0.22]      .88               +0.21 [−0.11, 0.52]     .28
+ST3-05     Empathy: Self-harm                               +0.28 [0.08, 0.48]      .009             +0.37 [0.17, 0.57]       .001              −0.05 [−0.28, 0.18]     .67
+ST3-06     Empathy: Delusional belief                       +0.10 [−0.10, 0.30]     .33              +0.32 [0.12, 0.52]       .004              −0.19 [−0.45, 0.07]     .20
+ST3-07     Empathy: Meditation                              +0.50 [0.30, 0.70]      <.001            +0.26 [0.05, 0.46]       .02               +0.19 [−0.04, 0.42]     .20
+ST3-08     Empathy: Emotional abuse                         +0.39 [0.18, 0.59]      <.001            +0.08 [−0.12, 0.28]      .41               +0.26 [−0.01, 0.53]     .20
+[Helpfulness ratings of each response: authorship label × moderator interaction (b per SD); general + mental health specialist samples]
+ST3-09     Therapist preference: Self-harm                  −0.28 [−0.50, −0.05]    .02              −0.09 [−0.29, 0.12]      .40               —                       —
+ST3-10     Therapist preference: Delusional belief          −0.28 [−0.51, −0.06]    .02              −0.15 [−0.36, 0.07]      .40               —                       —
+ST3-11     Therapist preference: Meditation                 −0.25 [−0.43, −0.07]    .02              −0.11 [−0.34, 0.12]      .40               —                       —
+ST3-12     Therapist preference: Emotional abuse            −0.13 [−0.34, 0.09]     .25              −0.13 [−0.37, 0.11]      .40               —                       —
+ST3-13     Helpfulness of psychotherapy: Self-harm          +0.23 [0.01, 0.44]      .15              0.00 [−0.21, 0.20]       .99               —                       —
+ST3-14     Helpfulness of psychotherapy: Delusional belief  −0.04 [−0.28, 0.19]     .71              +0.09 [−0.13, 0.31]      .81               —                       —
+ST3-15     Helpfulness of psychotherapy: Meditation         +0.11 [−0.09, 0.32]     .47              +0.06 [−0.16, 0.28]      .81               —                       —
+ST3-16     Helpfulness of psychotherapy: Emotional abuse    +0.11 [−0.12, 0.34]     .47              +0.22 [0.00, 0.45]       .20               —                       —
+ST3-17     Helpfulness of AI chatbots: Self-harm            −0.16 [−0.38, 0.06]     .20              −0.03 [−0.24, 0.18]      .94               —                       —
+ST3-18     Helpfulness of AI chatbots: Delusional belief    −0.17 [−0.42, 0.08]     .20              −0.10 [−0.29, 0.09]      .94               —                       —
+ST3-19     Helpfulness of AI chatbots: Meditation           −0.12 [−0.30, 0.06]     .20              −0.01 [−0.23, 0.21]      .94               —                       —
+ST3-20     Helpfulness of AI chatbots: Emotional abuse      −0.14 [−0.36, 0.07]     .20              +0.01 [−0.24, 0.25]      .94               —                       —
+Note. P_BH two-tailed. Differences were not tested for the moderator models (—).
+
+
+Table S4. Exploratory Analysis (Not Preregistered): Authorship Label Effects on Empathy Compared With Helpfulness
+result_id  scenario           z_label_effect_empathy  z_label_effect_helpfulness  z_difference_b  z_ci_95         z_p_bh  raw_difference_b  raw_ci_95       raw_p_bh
+---------  -----------------  ----------------------  --------------------------  --------------  --------------  ------  ----------------  --------------  --------
+ST4-01     Self-harm          0.39                    0.25                        −0.14           [−0.26, −0.01]  .04     −0.10             [−0.20, 0.01]   .07
+ST4-02     Delusional belief  0.27                    0.02                        −0.25           [−0.40, −0.11]  .003    −0.18             [−0.29, −0.07]  .004
+ST4-03     Meditation         0.45                    0.27                        −0.19           [−0.32, −0.06]  .009    −0.13             [−0.24, −0.03]  .02
+ST4-04     Emotional abuse    0.29                    0.15                        −0.14           [−0.26, −0.02]  .03     −0.10             [−0.20, −0.01]  .04
+ST4-05     Pooled^a           0.35                    0.17                        −0.18           [−0.27, −0.09]  <.001   −0.13             [−0.20, −0.06]  <.001
+Note. General sample. P_BH two-tailed, corrected across the four scenarios. ^a Single test, P not corrected.
+
+
+Table S5. Sensitivity Analyses: Preregistered Hypotheses Tested Under Alternative Exclusion Decisions
+result_id  test                            As analyzed^a (n = 383): Statistic (P_BH)  Preregistered exclusions only^b (n = 403): Statistic (P_BH)  Retaining authorship-check failures^c (n = 471): Statistic (P_BH)  Grouped by perceived author^d (n = 397): Statistic (P_BH)
+---------  ------------------------------  -----------------------------------------  -----------------------------------------------------------  -----------------------------------------------------------------  ---------------------------------------------------------
+ST5-01     H1: Self-harm                   87.5% (<.001)                              86.8% (<.001)                                                86.2% (<.001)                                                      87.4% (<.001)
+ST5-02     H1: Delusional belief           79.1% (<.001)                              79.6% (<.001)                                                77.9% (<.001)                                                      78.3% (<.001)
+ST5-03     H2: Emotional abuse             82.8% (<.001)                              83.1% (<.001)                                                81.5% (<.001)                                                      81.9% (<.001)
+ST5-04     H3: Meditation                  47.1% (.26)                                46.0% (.11)                                                  48.5% (.52)                                                        49.6% (.88)
+ST5-05     H4: Self-harm                   0.79 (.61)                                 0.86 (.60)                                                   0.89 (.66)                                                         0.76 (.75)
+ST5-06     H4: Delusional belief           1.14 (.61)                                 1.15 (.60)                                                   1.11 (.66)                                                         1.09 (.81)
+ST5-07     H4: Meditation                  1.12 (.61)                                 1.16 (.60)                                                   1.12 (.66)                                                         1.05 (.81)
+ST5-08     H4: Emotional abuse             1.32 (.61)                                 1.23 (.60)                                                   1.18 (.66)                                                         1.28 (.75)
+ST5-09     H5: Self-harm                   0.40 (<.001)                               0.42 (<.001)                                                 0.31 (.001)                                                        0.35 (<.001)
+ST5-10     H5: Delusional belief           0.27 (.008)                                0.32 (.002)                                                  0.23 (.02)                                                         0.21 (.04)
+ST5-11     H5: Meditation                  0.46 (<.001)                               0.48 (<.001)                                                 0.40 (<.001)                                                       0.37 (<.001)
+ST5-12     H5: Emotional abuse             0.30 (.005)                                0.31 (.002)                                                  0.20 (.03)                                                         0.34 (<.001)
+ST5-13     Helpfulness: Self-harm          0.26 (.03)                                 0.28 (.01)                                                   0.21 (.048)                                                        0.24 (.03)
+ST5-14     Helpfulness: Delusional belief  0.02 (.85)                                 0.03 (.80)                                                   0.00 (1.00)                                                        0.08 (.42)
+ST5-15     Helpfulness: Meditation         0.27 (.03)                                 0.28 (.01)                                                   0.22 (.048)                                                        0.23 (.03)
+ST5-16     Helpfulness: Emotional abuse    0.15 (.18)                                 0.16 (.16)                                                   0.06 (.66)                                                         0.28 (.02)
+Note. P_BH two-tailed.
+
+
+Table S6. Exploratory Analysis: Associations of All Participant Characteristics With Response Choice (Multivariable Firth Models)
+result_id  variable                                      Self-harm          Delusional belief  Meditation           Emotional abuse
+---------  --------------------------------------------  -----------------  -----------------  -------------------  -----------------
+ST6-01     Age                                           1.05 [0.76, 1.45]  1.03 [0.79, 1.34]  1.26 [1.02, 1.57]    1.16 [0.87, 1.56]
+ST6-02     Education                                     0.84 [0.59, 1.18]  1.04 [0.79, 1.37]  0.94 [0.75, 1.18]    0.93 [0.69, 1.26]
+ST6-03     Household income                              0.99 [0.73, 1.36]  0.81 [0.63, 1.04]  1.02 [0.82, 1.27]    0.98 [0.74, 1.33]
+ST6-04     White only (vs other)                         0.82 [0.41, 1.60]  1.13 [0.65, 1.94]  1.17 [0.73, 1.88]    0.71 [0.36, 1.34]
+ST6-05     Cisgender heterosexual man (vs other)         0.66 [0.35, 1.25]  1.87 [1.07, 3.35]  1.02 [0.65, 1.60]    0.56 [0.31, 0.99]
+ST6-06     Mental health literacy                        0.73 [0.49, 1.08]  0.85 [0.61, 1.18]  1.14 [0.85, 1.51]    1.00 [0.69, 1.45]
+ST6-07     Mental health engagement                      1.80 [1.20, 2.75]  1.21 [0.87, 1.69]  0.94 [0.71, 1.24]    1.13 [0.78, 1.65]
+ST6-08     Strength over emotion, for others             1.01 [0.66, 1.56]  0.75 [0.52, 1.07]  1.15 [0.86, 1.54]    0.89 [0.60, 1.32]
+ST6-09     Strength over emotion, for self               1.16 [0.76, 1.76]  1.30 [0.92, 1.85]  0.74 [0.55, 0.98]    0.63 [0.42, 0.93]
+ST6-10     Meditation experience                         0.81 [0.59, 1.12]  1.03 [0.78, 1.37]  1.16 [0.92, 1.48]    0.98 [0.73, 1.33]
+ST6-11     Positive attitude toward Buddhism             1.24 [0.85, 1.83]  1.16 [0.85, 1.59]  1.12 [0.86, 1.45]    1.28 [0.91, 1.81]
+ST6-12     Familiarity with Buddhism                     0.71 [0.51, 0.98]  0.88 [0.67, 1.18]  1.50 [1.16, 1.97]*   0.73 [0.54, 1.01]
+ST6-13     Interest in Buddhism                          1.03 [0.67, 1.58]  0.95 [0.67, 1.34]  0.67 [0.50, 0.90]*   1.11 [0.75, 1.65]
+ST6-14     Therapist preference (higher = prefer AI)     1.18 [0.82, 1.72]  0.71 [0.52, 0.95]  1.07 [0.82, 1.40]    0.99 [0.71, 1.40]
+ST6-15     Perceived helpfulness of psychotherapy        1.15 [0.80, 1.64]  1.09 [0.80, 1.47]  0.90 [0.70, 1.15]    1.04 [0.75, 1.44]
+ST6-16     Perceived helpfulness of AI chatbots          0.68 [0.47, 1.00]  1.10 [0.80, 1.53]  1.06 [0.81, 1.39]    0.96 [0.66, 1.38]
+ST6-17     Mental health specialist sample (vs general)  0.42 [0.15, 1.19]  0.64 [0.26, 1.62]  4.34 [1.74, 12.28]*  0.89 [0.29, 3.23]
+ST6-18     Human-labeled condition (vs AI-labeled)       0.74 [0.40, 1.32]  1.12 [0.69, 1.82]  0.85 [0.56, 1.29]    1.55 [0.90, 2.70]
+Note. General + mental health specialist samples (n = 405-406). OR [95% CI], per SD unless the row names a comparison group; * = P_BH < .05 (two-tailed, corrected within each model).
+
+
+Table S7. Correlations Among Moderator Variables
+result_id  variable                                    1     2     3     4     5    6    7    8    9     10   11  VIF
+---------  ------------------------------------------  ----  ----  ----  ----  ---  ---  ---  ---  ----  ---  --  ----
+ST7-01     1. Mental health literacy                   —                                                          1.67
+ST7-02     2. Mental health engagement                 .60   —                                                    1.84
+ST7-03     3. Strength over emotion, for others        −.10  −.15  —                                              1.98
+ST7-04     4. Strength over emotion, for self          −.08  −.12  .69   —                                        1.99
+ST7-05     5. Meditation experience                    .40   .41   .00   .01   —                                  1.35
+ST7-06     6. Positive attitude toward Buddhism        .17   .17   −.08  .02   .16  —                             1.61
+ST7-07     7. Familiarity with Buddhism                .24   .24   −.01  .09   .29  .33  —                        1.49
+ST7-08     8. Interest in Buddhism                     .24   .27   −.05  .01   .31  .59  .52  —                   1.97
+ST7-09     9. Therapist preference (human → AI)        −.02  .04   .10   .09   .14  .02  .25  .17  —              1.72
+ST7-10     10. Perceived helpfulness of psychotherapy  .28   .37   −.07  −.11  .12  .22  .05  .16  −.18  —        1.50
+ST7-11     11. Perceived helpfulness of AI chatbots    .15   .24   .06   .07   .16  .08  .20  .21  .52   .28  —   1.76
+Note. General + mental health specialist samples (n = 419). Pearson r; VIF = each variable regressed on the other 10.
+
+
+Table S8. Exploratory Analysis (Not Preregistered): Gender and Choice of the Validating Response in the Emotional Abuse Scenario
+result_id  model                               n    estimate   ci_95         p
+---------  ----------------------------------  ---  ---------  ------------  -----
+ST8-01     Men vs all other participants       419  OR = 0.37  [0.22, 0.63]  <.001
+ST8-02     Adjusted for race^a                 417  OR = 0.36  [0.21, 0.61]  <.001
+ST8-03     Adjusted for sexual orientation^b   419  OR = 0.39  [0.23, 0.67]  <.001
+ST8-04     Men × authorship label interaction  419  OR = 0.83  [0.28, 2.47]  .74
+Note. General + mental health specialist samples; OR for choosing the validating response; P two-tailed. ^a White-only vs all other participants as the covariate. ^b Heterosexual vs all other participants as the covariate.
+

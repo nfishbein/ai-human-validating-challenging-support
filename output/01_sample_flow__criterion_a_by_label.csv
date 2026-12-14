@@ -1,0 +1,3 @@
+label_condition,completers,failed_authorship_check,passed_or_unsure,pct_failed,pct_wilson_lo,pct_wilson_hi,test_used,min_expected_count,chi2_df1,p_chi2,diff_pct_points_human_minus_ai
+AI label,237,40,197,16.877637130801688,12.64614076569615,22.16574720045086,Pearson chi2 (no continuity correction),46.266932270916335,1.998110458384783,0.15749543679893235,5.0091553220285014
+Human label,265,58,207,21.88679245283019,17.329627819567218,27.247372821030897,Pearson chi2 (no continuity correction),46.266932270916335,1.998110458384783,0.15749543679893235,5.0091553220285014

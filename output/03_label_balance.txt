@@ -1,0 +1,45 @@
+[R-BALANCE] Balance of the authorship label conditions (two-tailed, uncorrected)
+
+general (N=383)
+  mental_health_literacy2b   AI M=  1.797 (n=187)  human M=  1.852 (n=196)  P=.50
+  mental_health_engagement   AI M=  1.861 (n=187)  human M=  2.020 (n=196)  P=.14
+  guidance_aiper             AI M= -1.037 (n=187)  human M= -1.158 (n=196)  P=.31
+  help_psychotherapist       AI M=  2.492 (n=187)  human M=  2.571 (n=196)  P=.43
+  help_ai                    AI M=  1.455 (n=187)  human M=  1.464 (n=196)  P=.93
+  buddhism_positive          AI M=  2.369 (n=187)  human M=  2.250 (n=196)  P=.30
+  buddhism_familiar          AI M=  0.626 (n=187)  human M=  0.714 (n=196)  P=.33
+  buddhism_interest          AI M=  1.310 (n=187)  human M=  1.276 (n=196)  P=.76
+  better_others              AI M= -0.032 (n=187)  human M= -0.066 (n=196)  P=.84
+  better_self                AI M=  0.294 (n=187)  human M=  0.138 (n=196)  P=.35
+  meditation_exp             AI M=  1.481 (n=187)  human M=  1.520 (n=196)  P=.72
+  age_years                  AI M= 42.658 (n=187)  human M= 43.883 (n=196)  P=.40
+  education_ord              AI M=  4.332 (n=187)  human M=  4.240 (n=196)  P=.55
+  income_ord                 AI M=  3.633 (n=180)  human M=  3.695 (n=190)  P=.77
+  white_only                 AI M=  0.692 (n=185)  human M=  0.714 (n=196)  P=.63
+  cis_hetero_male            AI M=  0.390 (n=187)  human M=  0.378 (n=196)  P=.80
+  gender (5 categories)      P=.68
+  Smallest P, moderators:   P=.14 (mental_health_engagement)
+  Smallest P, demographics: P=.40 (age_years)
+  Smallest P, variables measured after the scenarios: P=.35 (better_self)
+
+general + specialist (N=419)
+  mental_health_literacy2b   AI M=  1.906 (n=202)  human M=  1.977 (n=217)  P=.42
+  mental_health_engagement   AI M=  1.931 (n=202)  human M=  2.147 (n=217)  P=.04
+  guidance_aiper             AI M= -1.079 (n=202)  human M= -1.184 (n=217)  P=.35
+  help_psychotherapist       AI M=  2.554 (n=202)  human M=  2.613 (n=217)  P=.54
+  help_ai                    AI M=  1.446 (n=202)  human M=  1.447 (n=217)  P=.99
+  buddhism_positive          AI M=  2.361 (n=202)  human M=  2.304 (n=217)  P=.60
+  buddhism_familiar          AI M=  0.629 (n=202)  human M=  0.714 (n=217)  P=.33
+  buddhism_interest          AI M=  1.327 (n=202)  human M=  1.323 (n=217)  P=.97
+  better_others              AI M= -0.119 (n=202)  human M= -0.143 (n=217)  P=.88
+  better_self                AI M=  0.223 (n=202)  human M=  0.078 (n=217)  P=.37
+  meditation_exp             AI M=  1.525 (n=202)  human M=  1.594 (n=217)  P=.50
+  age_years                  AI M= 42.411 (n=202)  human M= 43.359 (n=217)  P=.49
+  education_ord              AI M=  4.450 (n=202)  human M=  4.396 (n=217)  P=.71
+  income_ord                 AI M=  3.677 (n=195)  human M=  3.782 (n=211)  P=.61
+  white_only                 AI M=  0.695 (n=200)  human M=  0.724 (n=217)  P=.52
+  cis_hetero_male            AI M=  0.376 (n=202)  human M=  0.346 (n=217)  P=.52
+  gender (5 categories)      P=.59
+  Smallest P, moderators:   P=.04 (mental_health_engagement)
+  Smallest P, demographics: P=.49 (age_years)
+  Smallest P, variables measured after the scenarios: P=.37 (better_self)

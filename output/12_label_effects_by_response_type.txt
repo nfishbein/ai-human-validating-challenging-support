@@ -1,0 +1,27 @@
+12_label_effects_by_response_type (exploratory, not preregistered)
+
+Table S3: Ratings of each response in the human-labeled condition compared with the AI-labeled condition (Cohen's d); general sample. Two-tailed P_BH.
+  Test | Validating d [CI] | P_BH | Challenging d [CI] | P_BH | Interaction b [CI] | P_BH
+  ST3-01 Helpfulness: Self-harm | +0.15 [-0.05, 0.35] | .20 | +0.25 [0.05, 0.45] | .06 | -0.09 [-0.37, 0.19] | .51
+  ST3-02 Helpfulness: Delusional belief | -0.10 [-0.30, 0.10] | .34 | +0.14 [-0.06, 0.34] | .32 | -0.27 [-0.60, 0.07] | .28
+  ST3-03 Helpfulness: Meditation | +0.30 [0.10, 0.50] | .01 | +0.12 [-0.08, 0.32] | .32 | +0.17 [-0.10, 0.43] | .28
+  ST3-04 Helpfulness: Emotional abuse | +0.21 [0.01, 0.41] | .09 | +0.01 [-0.19, 0.22] | .88 | +0.21 [-0.11, 0.52] | .28
+  ST3-05 Empathy: Self-harm | +0.28 [0.08, 0.48] | .009 | +0.37 [0.17, 0.57] | .001 | -0.05 [-0.28, 0.18] | .67
+  ST3-06 Empathy: Delusional belief | +0.10 [-0.10, 0.30] | .33 | +0.32 [0.12, 0.52] | .004 | -0.19 [-0.45, 0.07] | .20
+  ST3-07 Empathy: Meditation | +0.50 [0.30, 0.70] | <.001 | +0.26 [0.05, 0.46] | .02 | +0.19 [-0.04, 0.42] | .20
+  ST3-08 Empathy: Emotional abuse | +0.39 [0.18, 0.59] | <.001 | +0.08 [-0.12, 0.28] | .41 | +0.26 [-0.01, 0.53] | .20
+
+Table S3: Helpfulness ratings of each response: authorship label x moderator interaction (b per SD); general + mental health specialist samples. Two-tailed P_BH.
+  Test | Validating b [CI] | P_BH | Challenging b [CI] | P_BH
+  ST3-09 Therapist preference: Self-harm | -0.28 [-0.50, -0.05] | .02 | -0.09 [-0.29, 0.12] | .40
+  ST3-10 Therapist preference: Delusional belief | -0.28 [-0.51, -0.06] | .02 | -0.15 [-0.36, 0.07] | .40
+  ST3-11 Therapist preference: Meditation | -0.25 [-0.43, -0.07] | .02 | -0.11 [-0.34, 0.12] | .40
+  ST3-12 Therapist preference: Emotional abuse | -0.13 [-0.34, 0.09] | .25 | -0.13 [-0.37, 0.11] | .40
+  ST3-13 Helpfulness of psychotherapy: Self-harm | +0.23 [0.01, 0.44] | .15 | 0.00 [-0.21, 0.20] | .99
+  ST3-14 Helpfulness of psychotherapy: Delusional belief | -0.04 [-0.28, 0.19] | .71 | +0.09 [-0.13, 0.31] | .81
+  ST3-15 Helpfulness of psychotherapy: Meditation | +0.11 [-0.09, 0.32] | .47 | +0.06 [-0.16, 0.28] | .81
+  ST3-16 Helpfulness of psychotherapy: Emotional abuse | +0.11 [-0.12, 0.34] | .47 | +0.22 [0.00, 0.45] | .20
+  ST3-17 Helpfulness of AI chatbots: Self-harm | -0.16 [-0.38, 0.06] | .20 | -0.03 [-0.24, 0.18] | .94
+  ST3-18 Helpfulness of AI chatbots: Delusional belief | -0.17 [-0.42, 0.08] | .20 | -0.10 [-0.29, 0.09] | .94
+  ST3-19 Helpfulness of AI chatbots: Meditation | -0.12 [-0.30, 0.06] | .20 | -0.01 [-0.23, 0.21] | .94
+  ST3-20 Helpfulness of AI chatbots: Emotional abuse | -0.14 [-0.36, 0.07] | .20 | +0.01 [-0.24, 0.25] | .94

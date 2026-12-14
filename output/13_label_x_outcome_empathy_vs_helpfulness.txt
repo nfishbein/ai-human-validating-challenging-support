@@ -1,0 +1,12 @@
+13_label_x_outcome_empathy_vs_helpfulness (exploratory; general sample, N = 383)
+OLS, SEs clustered by participant; two-tailed; P_BH across the 4 scenarios (pooled row unadjusted).
+
+Table S4: Scenario | z: label effect empathy | z: label effect helpfulness | z: b | 95% CI | P_BH | raw: b | 95% CI | P_BH
+  ST4-01 Self-harm | 0.39 | 0.25 | -0.14 | [-0.26, -0.01] | .04 | -0.10 | [-0.20, 0.01] | .07   (n = 383, 766 rows)
+  ST4-02 Delusional belief | 0.27 | 0.02 | -0.25 | [-0.40, -0.11] | .003 | -0.18 | [-0.29, -0.07] | .004   (n = 382, 764 rows)
+  ST4-03 Meditation | 0.45 | 0.27 | -0.19 | [-0.32, -0.06] | .009 | -0.13 | [-0.24, -0.03] | .02   (n = 382, 764 rows)
+  ST4-04 Emotional abuse | 0.29 | 0.15 | -0.14 | [-0.26, -0.02] | .03 | -0.10 | [-0.20, -0.01] | .04   (n = 383, 766 rows)
+  ST4-05 Pooled (all 4 scenarios) | 0.35 | 0.17 | -0.18 | [-0.27, -0.09] | <.001 (unadjusted) | -0.13 | [-0.20, -0.06] | <.001 (unadjusted)   (n = 383, 3060 rows)
+
+R-EXP-labelxoutcome-pooled: human label raised empathy by 0.35 SD and helpfulness by 0.17 SD (label x outcome b=-0.18, 95% CI -0.27 to -0.09; P<.001)
+R-EXP-labelxoutcome-sc: b=-0.25 to -0.14; P_BH=.003-.04

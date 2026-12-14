@@ -1,0 +1,11 @@
+Gender and choice of the validating response, emotional abuse scenario (exploratory; general + specialist samples, N = 419)
+Men: n = 172 (including 1 transgender man); all other participants: n = 247
+
+[R-MEN-main] Chose validating: men 129/172 (75.0%) vs all others 220/247 (89.1%)
+[R-DISC-men-twice] Chose challenging: men 25.0% vs all others 10.9%
+
+Table S8 (OR for choosing the validating response; 95% CI; two-tailed P)
+  [ST8-01; R-MEN-main] Men vs all other participants: n = 419, OR = 0.37 [0.22, 0.63], P<.001
+  [ST8-02; R-MEN-adjusted] Adjusted for race (White only vs all others): n = 417, OR = 0.36 [0.21, 0.61], P<.001
+  [ST8-03; R-MEN-adjusted] Adjusted for sexual orientation (heterosexual vs all others): n = 419, OR = 0.39 [0.23, 0.67], P<.001
+  [ST8-04; R-MEN-adjusted] Men x authorship label interaction: n = 419, OR = 0.83 [0.28, 2.47], P=.74

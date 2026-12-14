@@ -1,0 +1,4 @@
+sample,active_records,not_completed,completed,flagged_exclude_opposite_author,excluded_sequential_exclude_opposite_author,flagged_exclude_fail_2plus_objective_attention,excluded_sequential_exclude_fail_2plus_objective_attention,flagged_exclude_open_text_incoherence,excluded_sequential_exclude_open_text_incoherence,flagged_exclude_llm_ai_generated,excluded_sequential_exclude_llm_ai_generated,flagged_2plus_criteria,excluded_total,analytic_n
+representative,535,33,502,98,98,0,0,1,1,30,20,10,119,383
+clinicians,52,3,49,12,12,0,0,0,0,1,1,0,13,36
+buddhist,86,4,82,13,13,0,0,0,0,1,1,0,14,68

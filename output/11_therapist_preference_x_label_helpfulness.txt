@@ -1,0 +1,28 @@
+Authorship label x moderator on scenario-average helpfulness (OLS, HC3; b per SD; general + specialist samples, N=419)
+  [R-PREF-x-label] Human-vs-AI psychotherapy pref. (predicted sign -):
+    Self-harm          n=419  b=-0.18 [-0.35, -0.01]  one-tailed P_BH=.02 (main text); two-tailed P_BH=.047 (Table S2)
+    Delusional belief  n=418  b=-0.21 [-0.37, -0.06]  one-tailed P_BH=.01 (main text); two-tailed P_BH=.03 (Table S2)
+    Meditation         n=418  b=-0.18 [-0.34, -0.02]  one-tailed P_BH=.02 (main text); two-tailed P_BH=.047 (Table S2)
+    Emotional abuse    n=419  b=-0.13 [-0.30, 0.04]  one-tailed P_BH=.07 (main text); two-tailed P_BH=.14 (Table S2)
+  [R-ATT-x-label] Perceived psychotherapy helpfulness (predicted sign +):
+    Self-harm          n=419  b=+0.11 [-0.05, 0.28]  one-tailed P_BH=.18 (main text); two-tailed P_BH=.36 (Table S2)
+    Delusional belief  n=418  b=+0.02 [-0.14, 0.18]  one-tailed P_BH=.39 (main text); two-tailed P_BH=.79 (Table S2)
+    Meditation         n=418  b=+0.09 [-0.08, 0.26]  one-tailed P_BH=.21 (main text); two-tailed P_BH=.43 (Table S2)
+    Emotional abuse    n=419  b=+0.17 [0.01, 0.32]  one-tailed P_BH=.08 (main text); two-tailed P_BH=.15 (Table S2)
+  [R-ATT-x-label] Perceived AI helpfulness (predicted sign -):
+    Self-harm          n=419  b=-0.09 [-0.25, 0.06]  one-tailed P_BH=.21 (main text); two-tailed P_BH=.42 (Table S2)
+    Delusional belief  n=418  b=-0.13 [-0.28, 0.01]  one-tailed P_BH=.15 (main text); two-tailed P_BH=.30 (Table S2)
+    Meditation         n=418  b=-0.07 [-0.22, 0.09]  one-tailed P_BH=.21 (main text); two-tailed P_BH=.42 (Table S2)
+    Emotional abuse    n=419  b=-0.07 [-0.23, 0.09]  one-tailed P_BH=.21 (main text); two-tailed P_BH=.42 (Table S2)
+
+Table S2  Helpfulness by therapist preference within each label condition (simple slopes; b per SD; two-tailed P_BH; BH within condition)
+  AI label:
+    Self-harm          n=419  b=+0.22 [0.09, 0.34]  P_BH=.002
+    Delusional belief  n=418  b=+0.23 [0.10, 0.35]  P_BH=.001
+    Meditation         n=418  b=+0.19 [0.07, 0.31]  P_BH=.002
+    Emotional abuse    n=419  b=+0.17 [0.04, 0.30]  P_BH=.009
+  Human label:
+    Self-harm          n=419  b=+0.04 [-0.08, 0.15]  P_BH=.84
+    Delusional belief  n=418  b=+0.01 [-0.08, 0.11]  P_BH=.84
+    Meditation         n=418  b=+0.01 [-0.10, 0.12]  P_BH=.84
+    Emotional abuse    n=419  b=+0.04 [-0.07, 0.15]  P_BH=.84

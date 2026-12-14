@@ -1,0 +1,181 @@
+result_id,row,column,n_column,mean,sd,min,max,n,pct
+T1-01,"Age, mean (SD) [range]","General sample, total",383,43.284595300261095,14.265065436826472,19.0,76.0,,
+T1-01,"Age, mean (SD) [range]",Labeled AI psychotherapist,187,42.657754010695186,14.37816748771398,19.0,76.0,,
+T1-01,"Age, mean (SD) [range]",Labeled human psychotherapist,196,43.88265306122449,14.16718871202375,19.0,75.0,,
+T1-01,"Age, mean (SD) [range]",Mental health specialist sample,36,38.833333333333336,9.80233208403563,23.0,62.0,,
+T1-01,"Age, mean (SD) [range]",Buddhist sample,68,41.39705882352941,14.32161471122536,20.0,76.0,,
+T1-02,Woman,"General sample, total",383,,,,,207.0,54.04699738903394
+T1-02,Woman,Labeled AI psychotherapist,187,,,,,101.0,54.01069518716577
+T1-02,Woman,Labeled human psychotherapist,196,,,,,106.0,54.08163265306123
+T1-02,Woman,Mental health specialist sample,36,,,,,31.0,86.11111111111111
+T1-02,Woman,Buddhist sample,68,,,,,36.0,52.94117647058823
+T1-03,Man,"General sample, total",383,,,,,167.0,43.60313315926893
+T1-03,Man,Labeled AI psychotherapist,187,,,,,82.0,43.850267379679146
+T1-03,Man,Labeled human psychotherapist,196,,,,,85.0,43.36734693877551
+T1-03,Man,Mental health specialist sample,36,,,,,4.0,11.11111111111111
+T1-03,Man,Buddhist sample,68,,,,,31.0,45.588235294117645
+T1-04,Nonbinary,"General sample, total",383,,,,,4.0,1.0443864229765014
+T1-04,Nonbinary,Labeled AI psychotherapist,187,,,,,2.0,1.0695187165775402
+T1-04,Nonbinary,Labeled human psychotherapist,196,,,,,2.0,1.0204081632653061
+T1-04,Nonbinary,Mental health specialist sample,36,,,,,1.0,2.7777777777777777
+T1-04,Nonbinary,Buddhist sample,68,,,,,0.0,0.0
+T1-05,Transgender man or transgender woman,"General sample, total",383,,,,,3.0,0.783289817232376
+T1-05,Transgender man or transgender woman,Labeled AI psychotherapist,187,,,,,2.0,1.0695187165775402
+T1-05,Transgender man or transgender woman,Labeled human psychotherapist,196,,,,,1.0,0.5102040816326531
+T1-05,Transgender man or transgender woman,Mental health specialist sample,36,,,,,0.0,0.0
+T1-05,Transgender man or transgender woman,Buddhist sample,68,,,,,0.0,0.0
+T1-06,Another identity or unsure,"General sample, total",383,,,,,2.0,0.5221932114882507
+T1-06,Another identity or unsure,Labeled AI psychotherapist,187,,,,,0.0,0.0
+T1-06,Another identity or unsure,Labeled human psychotherapist,196,,,,,2.0,1.0204081632653061
+T1-06,Another identity or unsure,Mental health specialist sample,36,,,,,0.0,0.0
+T1-06,Another identity or unsure,Buddhist sample,68,,,,,1.0,1.4705882352941178
+T1-07,Heterosexual or straight,"General sample, total",383,,,,,315.0,82.24543080939948
+T1-07,Heterosexual or straight,Labeled AI psychotherapist,187,,,,,155.0,82.88770053475936
+T1-07,Heterosexual or straight,Labeled human psychotherapist,196,,,,,160.0,81.63265306122449
+T1-07,Heterosexual or straight,Mental health specialist sample,36,,,,,26.0,72.22222222222223
+T1-07,Heterosexual or straight,Buddhist sample,68,,,,,55.0,80.88235294117646
+T1-08,Gay or lesbian,"General sample, total",383,,,,,18.0,4.699738903394256
+T1-08,Gay or lesbian,Labeled AI psychotherapist,187,,,,,9.0,4.81283422459893
+T1-08,Gay or lesbian,Labeled human psychotherapist,196,,,,,9.0,4.591836734693878
+T1-08,Gay or lesbian,Mental health specialist sample,36,,,,,1.0,2.7777777777777777
+T1-08,Gay or lesbian,Buddhist sample,68,,,,,3.0,4.411764705882353
+T1-09,Bisexual,"General sample, total",383,,,,,36.0,9.399477806788513
+T1-09,Bisexual,Labeled AI psychotherapist,187,,,,,18.0,9.62566844919786
+T1-09,Bisexual,Labeled human psychotherapist,196,,,,,18.0,9.183673469387756
+T1-09,Bisexual,Mental health specialist sample,36,,,,,6.0,16.666666666666668
+T1-09,Bisexual,Buddhist sample,68,,,,,5.0,7.352941176470588
+T1-10,"Pansexual, asexual, or another orientation","General sample, total",383,,,,,10.0,2.6109660574412534
+T1-10,"Pansexual, asexual, or another orientation",Labeled AI psychotherapist,187,,,,,4.0,2.1390374331550803
+T1-10,"Pansexual, asexual, or another orientation",Labeled human psychotherapist,196,,,,,6.0,3.061224489795918
+T1-10,"Pansexual, asexual, or another orientation",Mental health specialist sample,36,,,,,1.0,2.7777777777777777
+T1-10,"Pansexual, asexual, or another orientation",Buddhist sample,68,,,,,5.0,7.352941176470588
+T1-11,Unsure or prefer not to answer,"General sample, total",383,,,,,4.0,1.0443864229765014
+T1-11,Unsure or prefer not to answer,Labeled AI psychotherapist,187,,,,,1.0,0.5347593582887701
+T1-11,Unsure or prefer not to answer,Labeled human psychotherapist,196,,,,,3.0,1.530612244897959
+T1-11,Unsure or prefer not to answer,Mental health specialist sample,36,,,,,2.0,5.555555555555555
+T1-11,Unsure or prefer not to answer,Buddhist sample,68,,,,,0.0,0.0
+T1-12,White,"General sample, total",383,,,,,295.0,77.02349869451697
+T1-12,White,Labeled AI psychotherapist,187,,,,,144.0,77.00534759358288
+T1-12,White,Labeled human psychotherapist,196,,,,,151.0,77.04081632653062
+T1-12,White,Mental health specialist sample,36,,,,,30.0,83.33333333333333
+T1-12,White,Buddhist sample,68,,,,,37.0,54.411764705882355
+T1-13,Black or African American,"General sample, total",383,,,,,50.0,13.054830287206267
+T1-13,Black or African American,Labeled AI psychotherapist,187,,,,,23.0,12.29946524064171
+T1-13,Black or African American,Labeled human psychotherapist,196,,,,,27.0,13.775510204081632
+T1-13,Black or African American,Mental health specialist sample,36,,,,,4.0,11.11111111111111
+T1-13,Black or African American,Buddhist sample,68,,,,,2.0,2.9411764705882355
+T1-14,Hispanic or Latino,"General sample, total",383,,,,,36.0,9.399477806788513
+T1-14,Hispanic or Latino,Labeled AI psychotherapist,187,,,,,19.0,10.16042780748663
+T1-14,Hispanic or Latino,Labeled human psychotherapist,196,,,,,17.0,8.673469387755102
+T1-14,Hispanic or Latino,Mental health specialist sample,36,,,,,1.0,2.7777777777777777
+T1-14,Hispanic or Latino,Buddhist sample,68,,,,,2.0,2.9411764705882355
+T1-15,East Asian or Pacific Islander,"General sample, total",383,,,,,16.0,4.177545691906006
+T1-15,East Asian or Pacific Islander,Labeled AI psychotherapist,187,,,,,10.0,5.347593582887701
+T1-15,East Asian or Pacific Islander,Labeled human psychotherapist,196,,,,,6.0,3.061224489795918
+T1-15,East Asian or Pacific Islander,Mental health specialist sample,36,,,,,0.0,0.0
+T1-15,East Asian or Pacific Islander,Buddhist sample,68,,,,,19.0,27.941176470588236
+T1-16,South or Southeast Asian,"General sample, total",383,,,,,11.0,2.8720626631853787
+T1-16,South or Southeast Asian,Labeled AI psychotherapist,187,,,,,3.0,1.6042780748663101
+T1-16,South or Southeast Asian,Labeled human psychotherapist,196,,,,,8.0,4.081632653061225
+T1-16,South or Southeast Asian,Mental health specialist sample,36,,,,,2.0,5.555555555555555
+T1-16,South or Southeast Asian,Buddhist sample,68,,,,,15.0,22.058823529411764
+T1-17,American Indian or Alaska Native,"General sample, total",383,,,,,5.0,1.3054830287206267
+T1-17,American Indian or Alaska Native,Labeled AI psychotherapist,187,,,,,3.0,1.6042780748663101
+T1-17,American Indian or Alaska Native,Labeled human psychotherapist,196,,,,,2.0,1.0204081632653061
+T1-17,American Indian or Alaska Native,Mental health specialist sample,36,,,,,0.0,0.0
+T1-17,American Indian or Alaska Native,Buddhist sample,68,,,,,3.0,4.411764705882353
+T1-18,Middle Eastern or North African,"General sample, total",383,,,,,3.0,0.783289817232376
+T1-18,Middle Eastern or North African,Labeled AI psychotherapist,187,,,,,3.0,1.6042780748663101
+T1-18,Middle Eastern or North African,Labeled human psychotherapist,196,,,,,0.0,0.0
+T1-18,Middle Eastern or North African,Mental health specialist sample,36,,,,,0.0,0.0
+T1-18,Middle Eastern or North African,Buddhist sample,68,,,,,0.0,0.0
+T1-19,Caribbean,"General sample, total",383,,,,,2.0,0.5221932114882507
+T1-19,Caribbean,Labeled AI psychotherapist,187,,,,,0.0,0.0
+T1-19,Caribbean,Labeled human psychotherapist,196,,,,,2.0,1.0204081632653061
+T1-19,Caribbean,Mental health specialist sample,36,,,,,1.0,2.7777777777777777
+T1-19,Caribbean,Buddhist sample,68,,,,,0.0,0.0
+T1-20,Selected more than one option,"General sample, total",383,,,,,32.0,8.355091383812011
+T1-20,Selected more than one option,Labeled AI psychotherapist,187,,,,,17.0,9.090909090909092
+T1-20,Selected more than one option,Labeled human psychotherapist,196,,,,,15.0,7.653061224489796
+T1-20,Selected more than one option,Mental health specialist sample,36,,,,,2.0,5.555555555555555
+T1-20,Selected more than one option,Buddhist sample,68,,,,,8.0,11.764705882352942
+T1-21,Prefer not to answer,"General sample, total",383,,,,,2.0,0.5221932114882507
+T1-21,Prefer not to answer,Labeled AI psychotherapist,187,,,,,2.0,1.0695187165775402
+T1-21,Prefer not to answer,Labeled human psychotherapist,196,,,,,0.0,0.0
+T1-21,Prefer not to answer,Mental health specialist sample,36,,,,,0.0,0.0
+T1-21,Prefer not to answer,Buddhist sample,68,,,,,0.0,0.0
+T1-22,Less than high school,"General sample, total",383,,,,,2.0,0.5221932114882507
+T1-22,Less than high school,Labeled AI psychotherapist,187,,,,,1.0,0.5347593582887701
+T1-22,Less than high school,Labeled human psychotherapist,196,,,,,1.0,0.5102040816326531
+T1-22,Less than high school,Mental health specialist sample,36,,,,,0.0,0.0
+T1-22,Less than high school,Buddhist sample,68,,,,,2.0,2.9411764705882355
+T1-23,High school diploma or GED,"General sample, total",383,,,,,65.0,16.971279373368148
+T1-23,High school diploma or GED,Labeled AI psychotherapist,187,,,,,33.0,17.647058823529413
+T1-23,High school diploma or GED,Labeled human psychotherapist,196,,,,,32.0,16.3265306122449
+T1-23,High school diploma or GED,Mental health specialist sample,36,,,,,0.0,0.0
+T1-23,High school diploma or GED,Buddhist sample,68,,,,,7.0,10.294117647058824
+T1-24,"Some college, no degree","General sample, total",383,,,,,62.0,16.18798955613577
+T1-24,"Some college, no degree",Labeled AI psychotherapist,187,,,,,26.0,13.903743315508022
+T1-24,"Some college, no degree",Labeled human psychotherapist,196,,,,,36.0,18.367346938775512
+T1-24,"Some college, no degree",Mental health specialist sample,36,,,,,0.0,0.0
+T1-24,"Some college, no degree",Buddhist sample,68,,,,,9.0,13.235294117647058
+T1-25,Associate degree,"General sample, total",383,,,,,40.0,10.443864229765014
+T1-25,Associate degree,Labeled AI psychotherapist,187,,,,,17.0,9.090909090909092
+T1-25,Associate degree,Labeled human psychotherapist,196,,,,,23.0,11.73469387755102
+T1-25,Associate degree,Mental health specialist sample,36,,,,,0.0,0.0
+T1-25,Associate degree,Buddhist sample,68,,,,,9.0,13.235294117647058
+T1-26,Bachelor's degree,"General sample, total",383,,,,,140.0,36.55352480417755
+T1-26,Bachelor's degree,Labeled AI psychotherapist,187,,,,,69.0,36.898395721925134
+T1-26,Bachelor's degree,Labeled human psychotherapist,196,,,,,71.0,36.224489795918366
+T1-26,Bachelor's degree,Mental health specialist sample,36,,,,,10.0,27.77777777777778
+T1-26,Bachelor's degree,Buddhist sample,68,,,,,30.0,44.11764705882353
+T1-27,Master's degree,"General sample, total",383,,,,,55.0,14.360313315926893
+T1-27,Master's degree,Labeled AI psychotherapist,187,,,,,35.0,18.71657754010695
+T1-27,Master's degree,Labeled human psychotherapist,196,,,,,20.0,10.204081632653061
+T1-27,Master's degree,Mental health specialist sample,36,,,,,20.0,55.55555555555556
+T1-27,Master's degree,Buddhist sample,68,,,,,9.0,13.235294117647058
+T1-28,"Doctorate (eg, PhD, PsyD, MD, JD)","General sample, total",383,,,,,19.0,4.960835509138382
+T1-28,"Doctorate (eg, PhD, PsyD, MD, JD)",Labeled AI psychotherapist,187,,,,,6.0,3.2085561497326203
+T1-28,"Doctorate (eg, PhD, PsyD, MD, JD)",Labeled human psychotherapist,196,,,,,13.0,6.63265306122449
+T1-28,"Doctorate (eg, PhD, PsyD, MD, JD)",Mental health specialist sample,36,,,,,6.0,16.666666666666668
+T1-28,"Doctorate (eg, PhD, PsyD, MD, JD)",Buddhist sample,68,,,,,2.0,2.9411764705882355
+T1-29,"Less than $25,000","General sample, total",383,,,,,47.0,12.27154046997389
+T1-29,"Less than $25,000",Labeled AI psychotherapist,187,,,,,22.0,11.764705882352942
+T1-29,"Less than $25,000",Labeled human psychotherapist,196,,,,,25.0,12.755102040816327
+T1-29,"Less than $25,000",Mental health specialist sample,36,,,,,2.0,5.555555555555555
+T1-29,"Less than $25,000",Buddhist sample,68,,,,,7.0,10.294117647058824
+T1-30,"$25,000 to <$50,000","General sample, total",383,,,,,77.0,20.10443864229765
+T1-30,"$25,000 to <$50,000",Labeled AI psychotherapist,187,,,,,40.0,21.390374331550802
+T1-30,"$25,000 to <$50,000",Labeled human psychotherapist,196,,,,,37.0,18.877551020408163
+T1-30,"$25,000 to <$50,000",Mental health specialist sample,36,,,,,3.0,8.333333333333334
+T1-30,"$25,000 to <$50,000",Buddhist sample,68,,,,,13.0,19.11764705882353
+T1-31,"$50,000 to <$75,000","General sample, total",383,,,,,88.0,22.97650130548303
+T1-31,"$50,000 to <$75,000",Labeled AI psychotherapist,187,,,,,38.0,20.32085561497326
+T1-31,"$50,000 to <$75,000",Labeled human psychotherapist,196,,,,,50.0,25.510204081632654
+T1-31,"$50,000 to <$75,000",Mental health specialist sample,36,,,,,8.0,22.22222222222222
+T1-31,"$50,000 to <$75,000",Buddhist sample,68,,,,,15.0,22.058823529411764
+T1-32,"$75,000 to <$100,000","General sample, total",383,,,,,45.0,11.74934725848564
+T1-32,"$75,000 to <$100,000",Labeled AI psychotherapist,187,,,,,26.0,13.903743315508022
+T1-32,"$75,000 to <$100,000",Labeled human psychotherapist,196,,,,,19.0,9.693877551020408
+T1-32,"$75,000 to <$100,000",Mental health specialist sample,36,,,,,8.0,22.22222222222222
+T1-32,"$75,000 to <$100,000",Buddhist sample,68,,,,,14.0,20.58823529411765
+T1-33,"$100,000 to <$150,000","General sample, total",383,,,,,69.0,18.01566579634465
+T1-33,"$100,000 to <$150,000",Labeled AI psychotherapist,187,,,,,37.0,19.78609625668449
+T1-33,"$100,000 to <$150,000",Labeled human psychotherapist,196,,,,,32.0,16.3265306122449
+T1-33,"$100,000 to <$150,000",Mental health specialist sample,36,,,,,9.0,25.0
+T1-33,"$100,000 to <$150,000",Buddhist sample,68,,,,,9.0,13.235294117647058
+T1-34,"$150,000 to <$200,000","General sample, total",383,,,,,27.0,7.049608355091384
+T1-34,"$150,000 to <$200,000",Labeled AI psychotherapist,187,,,,,10.0,5.347593582887701
+T1-34,"$150,000 to <$200,000",Labeled human psychotherapist,196,,,,,17.0,8.673469387755102
+T1-34,"$150,000 to <$200,000",Mental health specialist sample,36,,,,,4.0,11.11111111111111
+T1-34,"$150,000 to <$200,000",Buddhist sample,68,,,,,4.0,5.882352941176471
+T1-35,"$200,000 or more","General sample, total",383,,,,,17.0,4.438642297650131
+T1-35,"$200,000 or more",Labeled AI psychotherapist,187,,,,,7.0,3.7433155080213902
+T1-35,"$200,000 or more",Labeled human psychotherapist,196,,,,,10.0,5.1020408163265305
+T1-35,"$200,000 or more",Mental health specialist sample,36,,,,,2.0,5.555555555555555
+T1-35,"$200,000 or more",Buddhist sample,68,,,,,3.0,4.411764705882353
+T1-36,Prefer not to answer or not reported,"General sample, total",383,,,,,13.0,3.3942558746736293
+T1-36,Prefer not to answer or not reported,Labeled AI psychotherapist,187,,,,,7.0,3.7433155080213902
+T1-36,Prefer not to answer or not reported,Labeled human psychotherapist,196,,,,,6.0,3.061224489795918
+T1-36,Prefer not to answer or not reported,Mental health specialist sample,36,,,,,0.0,0.0
+T1-36,Prefer not to answer or not reported,Buddhist sample,68,,,,,3.0,4.411764705882353

@@ -1,0 +1,30 @@
+Moderators of choice (logistic regression, HC0 robust SEs; OR per SD of the moderator)
+
+[R-MOD-lit-eng] Mental health literacy / engagement -> choosing the clinician-preferred response (general + specialist samples)
+  MH literacy                      Self-harm          n=419  OR 0.83 [0.59, 1.18]  two-tailed P_BH=.90
+  MH literacy                      Delusional belief  n=418  OR 0.94 [0.72, 1.24]  two-tailed P_BH=.90
+  MH literacy                      Emotional abuse    n=419  OR 0.98 [0.73, 1.32]  two-tailed P_BH=.90
+  MH engagement                    Self-harm          n=419  OR 1.21 [0.92, 1.60]  two-tailed P_BH=.34
+  MH engagement                    Delusional belief  n=418  OR 1.13 [0.88, 1.45]  two-tailed P_BH=.34
+  MH engagement                    Emotional abuse    n=419  OR 1.14 [0.87, 1.49]  two-tailed P_BH=.34
+  Main text: all P_BH >= .34
+
+[R-MOD-strength] Strength over emotion (others / self) -> choosing the challenging response (general + specialist samples; predicted OR > 1)
+  Strength/perseverance (others)   Self-harm          n=419  OR 0.96 [0.73, 1.25]  one-tailed P_BH=.85 (main text); two-tailed P_BH=.75 (Table S2)
+  Strength/perseverance (others)   Delusional belief  n=418  OR 0.89 [0.70, 1.12]  one-tailed P_BH=.85 (main text); two-tailed P_BH=.62 (Table S2)
+  Strength/perseverance (self)     Self-harm          n=419  OR 0.95 [0.72, 1.26]  one-tailed P_BH=.63 (main text); two-tailed P_BH=.74 (Table S2)
+  Strength/perseverance (self)     Delusional belief  n=418  OR 1.06 [0.83, 1.35]  one-tailed P_BH=.63 (main text); two-tailed P_BH=.74 (Table S2)
+  Main text: all P_BH >= .63 (one-tailed)
+
+[R-H3-med-exp; R-H3-bud-pos; R-EXP-bud-fam; R-EXP-bud-int] Meditation / Buddhism variables -> choosing the validating response in the meditation scenario
+Table S2: General + Buddhist samples (as reported in the main text), N=451
+  Meditation experience            Meditation         n=450  OR 1.23 [1.02, 1.49]  two-tailed P_BH=.07
+  Buddhism positive attitude       Meditation         n=450  OR 1.02 [0.84, 1.24]  two-tailed P_BH=.86
+  Buddhism familiarity             Meditation         n=450  OR 1.51 [1.19, 1.91]  two-tailed P_BH=.003
+  Buddhism interest                Meditation         n=450  OR 0.96 [0.77, 1.18]  two-tailed P_BH=.86
+
+Table S2: General sample (as preregistered), N=383
+  Meditation experience            Meditation         n=382  OR 1.24 [1.02, 1.52]  two-tailed P_BH=.07
+  Buddhism positive attitude       Meditation         n=382  OR 1.03 [0.84, 1.25]  two-tailed P_BH=.81
+  Buddhism familiarity             Meditation         n=382  OR 1.36 [1.09, 1.70]  two-tailed P_BH=.03
+  Buddhism interest                Meditation         n=382  OR 0.97 [0.79, 1.18]  two-tailed P_BH=.81
