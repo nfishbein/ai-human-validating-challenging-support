@@ -10,15 +10,7 @@ The analysis dataset (data/derived/analysis_dataset.csv, written by
 who did not finish or were excluded. Every variable is described in
 data/codebook.csv and data/codebook_derived.csv. Scenarios are numbered
 1 = self-harm, 2 = delusional belief, 3 = meditation, 4 = emotional abuse.
-
-Two data files: data/raw_full.csv (all variables; not published, available
-from the authors on request) and data/raw_public.csv (published; the only
-demographic variable it keeps is gender). 00_clean.py uses the full file when
-it is present. With the public file, the results that need age, sexual
-orientation, race, education or income are not recomputed; see
-full_data_available and save_or_check below.
 """
-import io
 from pathlib import Path
 
 import numpy as np
@@ -36,7 +28,6 @@ DATA_DIR = REPO / "data"
 DERIVED_DIR = DATA_DIR / "derived"
 ANALYSIS_FILE = DERIVED_DIR / "analysis_dataset.csv"
 OUTPUT_DIR = REPO / "output"
-NEEDS_FULL_DATA = "needs the full data file (see README, Data); the saved result in output/ is kept"
 
 # Columns stored as True/False in the analysis dataset.
 BOOL_COLS = ["is_completed", "exclude_opposite_author", "exclude_fail_2plus_objective_attention",
@@ -56,74 +47,6 @@ def load_analysis_data():
     for c in BOOL_COLS:
         df[c] = df[c].astype(bool)
     return df
-
-
-def full_data_available(df):
-    """True if the analysis dataset was built from the full data file (it then
-    has age and the other demographics that raw_public.csv leaves out)."""
-    return "age_years" in df.columns
-
-
-def note_public(text):
-    """Print a public-data notice (run_all.py shows these lines)."""
-    print(f"[public data] {text}")
-
-
-def save_or_check(table, path, key, full, expected_rows=None):
-    """With the full data, write `table` to `path`. With the public data,
-    `table` holds only the rows that could be computed: compare them with the
-    saved full-data file and leave that file unchanged. The check fails unless
-    the recomputed table has the saved file's columns, `expected_rows` rows and
-    unique keys, and every recomputed row matches its saved row."""
-    path = Path(path)
-    if full:
-        table.to_csv(path, index=False)
-        return
-    # Round-trip through CSV so both tables are typed the same way.
-    new = pd.read_csv(io.StringIO(table.to_csv(index=False)), keep_default_na=False)
-    if not path.exists():
-        raise FileNotFoundError(
-            f"{path} is missing. It ships with the repository and holds results computed from the "
-            "full data file, which the public data cannot recreate; restore it from the repository.")
-    saved = pd.read_csv(path, keep_default_na=False)
-    problems = []
-    if expected_rows is not None and len(new) != expected_rows:
-        problems.append(f"{len(new)} rows recomputed, expected {expected_rows}")
-    if len(new) == 0:
-        problems.append("no rows recomputed")
-    if list(new.columns) != list(saved.columns):
-        problems.append("columns differ from the saved file")
-    for name, t in [("recomputed", new), ("saved", saved)]:
-        if t.duplicated(key).any():
-            problems.append(f"duplicate keys in the {name} table")
-    if not problems:
-        merged = new.merge(saved, on=key, how="left", suffixes=("", "__saved"),
-                           indicator=True, validate="one_to_one")
-        missing = int((merged["_merge"] != "both").sum())
-        if missing:
-            problems.append(f"{missing} recomputed rows not in the saved file")
-        for c in new.columns:
-            if c in key:
-                continue
-            a, b = merged[c], merged[f"{c}__saved"]
-            an, bn = pd.to_numeric(a, errors="coerce"), pd.to_numeric(b, errors="coerce")
-            numeric = an.notna() & bn.notna()
-            same = np.where(numeric, np.isclose(an, bn, rtol=1e-9, atol=1e-12),
-                            a.astype(str) == b.astype(str))
-            if not same.all():
-                problems.append(f"values differ in column {c}")
-    if problems:
-        raise AssertionError(f"{path.name}: " + "; ".join(problems))
-    note_public(f"{path.name}: {len(new)} of {len(saved)} rows recomputed, all match the saved file")
-
-
-def save_text(text, path, full):
-    """Write a text summary, except with the public data (the saved full-data
-    summary is kept)."""
-    if full:
-        Path(path).write_text(text + "\n", encoding="utf-8")
-    else:
-        note_public(f"{Path(path).name}: saved full-data summary kept")
 
 
 SAMPLE_DEFS = {

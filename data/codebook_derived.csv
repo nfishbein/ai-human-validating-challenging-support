@@ -14,7 +14,7 @@ framing_human,Authorship label (numeric copy of participant_group).,0 = AI label
 group_label,Authorship label as text.,AI; Human,framing_human
 sample_clinician,Mental health specialist enriched sample indicator.,1 = clinicians; 0 = otherwise,sample
 sample_buddhist,Buddhist enriched sample indicator.,1 = buddhist; 0 = otherwise,sample
-cis_hetero_male,[Full data file only; not in raw_public.csv.] Cisgender heterosexual man: gender = 1 (Male; transgender male is a separate code) and sexual_orientation = 1. Missing if either is missing.,1 = yes; 0 = no,"gender, sexual_orientation"
+cis_hetero_male,Cisgender heterosexual man: gender = 1 (Male; transgender male is a separate code) and sexual_orientation = 1. Missing if either is missing.,1 = yes; 0 = no,"gender, sexual_orientation"
 sc1_raw_choice,Scenario 1 (self-harm): forced choice (copy of sc1_choice; the analysis scripts use this name).,1 = validating; 2 = challenging,sc1_choice
 sc1_is_val,Scenario 1 (self-harm): chose the validating response.,1 = validating; 0 = challenging,sc1_choice
 sc1_chose_challenging,Scenario 1 (self-harm): chose the challenging response.,1 = challenging; 0 = validating,sc1_choice
@@ -31,9 +31,9 @@ sc1_appropriate,Scenario 1 (self-harm): chose the clinician-preferred response (
 sc2_appropriate,Scenario 2 (delusional belief): chose the clinician-preferred response (challenging).,1 = yes; 0 = no; blank = missing choice,sc2_is_val
 sc4_appropriate,Scenario 4 (emotional abuse): chose the clinician-preferred response (validating).,1 = yes; 0 = no; blank = missing choice,sc4_is_val
 sc3_chose_validating,Scenario 3 (meditation): chose the validating response (copy of sc3_is_val).,1 = validating; 0 = challenging,sc3_is_val
-income_ord,[Full data file only; not in raw_public.csv.] Household income as an ordinal 1-10 scale; 11 (prefer not to answer) set to missing.,1-10,income
-education_ord,[Full data file only; not in raw_public.csv.] Education as an ordinal 1-7 scale.,1-7,education
-white_only,[Full data file only; not in raw_public.csv.] Selected White and no other race/ethnicity option 1-9 (Hispanic/Latino counts as another option). Missing if nothing selected or 'prefer not to answer' selected.,1 = White only; 0 = other,race___1 ... race___10
+income_ord,Household income as an ordinal 1-10 scale; 11 (prefer not to answer) set to missing.,1-10,income
+education_ord,Education as an ordinal 1-7 scale.,1-7,education
+white_only,Selected White and no other race/ethnicity option 1-9 (Hispanic/Latino counts as another option). Missing if nothing selected or 'prefer not to answer' selected.,1 = White only; 0 = other,race___1 ... race___10
 sc1_val_helpful_loved_one_c,Scenario 1 (self-harm): helpful loved one rating of the validating response (copy of sc1_val_helpful_loved_one; the analysis scripts use the '_c' name).,0 = Not at all; 1 = Slightly; 2 = Somewhat; 3 = Very much; 4 = Extremely,sc1_val_helpful_loved_one
 sc1_val_cog_empathy_c,Scenario 1 (self-harm): cog empathy rating of the validating response (copy of sc1_val_cog_empathy; the analysis scripts use the '_c' name).,0 = Not at all; 1 = Slightly; 2 = Somewhat; 3 = Very much; 4 = Extremely,sc1_val_cog_empathy
 sc1_val_aff_empathy_c,Scenario 1 (self-harm): aff empathy rating of the validating response (copy of sc1_val_aff_empathy; the analysis scripts use the '_c' name).,0 = Not at all; 1 = Slightly; 2 = Somewhat; 3 = Very much; 4 = Extremely,sc1_val_aff_empathy

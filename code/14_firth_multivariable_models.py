@@ -27,10 +27,6 @@ import utils
 
 data = utils.select_sample(utils.load_analysis_data(), "general+specialist")
 assert len(data) == 419
-if not utils.full_data_available(data):
-    # Every model includes age, education, income and the race and orientation indicators.
-    utils.note_public(f"Table S6 (multivariable Firth models): {utils.NEEDS_FULL_DATA}")
-    sys.exit(0)
 
 # --- Variables ---
 # Gender and sexual orientation enter only through one indicator, cisgender

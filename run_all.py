@@ -5,8 +5,7 @@ run_all.py: reproduce every result in the paper with one command.
 
 Runs the numbered scripts in code/ (00_clean.py, 01_..., ...) in order, each
 as its own process. Stops at the first script that fails and prints its error
-output. Warnings from scripts that succeed, and notices about results that
-need the full data file, are printed under the script's name.
+output. Warnings from scripts that succeed are printed under the script's name.
 """
 import re
 import subprocess
@@ -38,10 +37,6 @@ for script in scripts:
         sys.exit(f"\nStopped: code/{script.name} failed (exit code {proc.returncode}). "
                  "Scripts after it were not run.")
     print(f"  ok      {script.name:<55} {elapsed:6.1f} s")
-    # Notices printed when only the public data file is present.
-    for line in proc.stdout.splitlines():
-        if line.startswith("[public data]"):
-            print(f"          {line}")
     if proc.stderr.strip():
         print("          warnings:")
         for line in proc.stderr.strip().splitlines():

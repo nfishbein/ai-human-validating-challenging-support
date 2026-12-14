@@ -6,10 +6,6 @@ Sample: general + mental health specialist samples (N = 419). Logistic
 regressions with HC0 robust SEs, each adjusted for specialist-sample
 membership. P values are two-tailed and uncorrected.
 
-With the public data file (gender is the only demographic), the two models
-adjusted for race and for sexual orientation are skipped; the other two are
-recomputed and compared with the saved file.
-
 Writes output/15_gender_emotional_abuse.csv and .txt.
 """
 import numpy as np
@@ -22,7 +18,6 @@ OUT.mkdir(exist_ok=True)
 
 df = utils.select_sample(utils.load_analysis_data(), "general+specialist")
 assert len(df) == 419
-FULL = utils.full_data_available(df)
 
 # Gender codes: 1 man, 2 woman, 3 nonbinary, 4 transgender man, 5 transgender
 # woman, 6 another identity, 7 unsure. Men = codes 1 and 4.
@@ -30,10 +25,9 @@ gender = pd.to_numeric(df["gender"], errors="coerce")
 df["man"] = gender.isin([1, 4]).astype(float)
 df.loc[gender.isna(), "man"] = np.nan
 # Heterosexual = sexual orientation code 1; every other answer counts as 0.
-if FULL:
-    orientation = pd.to_numeric(df["sexual_orientation"], errors="coerce")
-    df["heterosexual"] = (orientation == 1).astype(float)
-    df.loc[orientation.isna(), "heterosexual"] = np.nan
+orientation = pd.to_numeric(df["sexual_orientation"], errors="coerce")
+df["heterosexual"] = (orientation == 1).astype(float)
+df.loc[orientation.isna(), "heterosexual"] = np.nan
 
 # Outcome: sc4_is_val = 1 if the validating (clinician-preferred) response was
 # chosen. white_only is missing for the two participants who did not report
@@ -49,14 +43,11 @@ MODELS = [
 ]
 rows = []
 for label, formula, term in MODELS:
-    if not FULL and ("white_only" in formula or "heterosexual" in formula):
-        utils.note_public(f"Table S8, {label}: {utils.NEEDS_FULL_DATA}")
-        continue
     fit = utils.fit_logistic(formula, df)
     rows.append(utils.extract(fit, term, "logistic",
                               {"model": label, "formula": formula, "n": int(fit.nobs)}))
 res = pd.DataFrame(rows)
-utils.save_or_check(res, OUT / "15_gender_emotional_abuse.csv", ["model", "term"], FULL, expected_rows=2)
+res.to_csv(OUT / "15_gender_emotional_abuse.csv", index=False)
 
 # Percentage choosing each response, men vs all other participants.
 men, others = df.loc[df["man"] == 1, "sc4_is_val"], df.loc[df["man"] == 0, "sc4_is_val"]
@@ -80,4 +71,4 @@ for r in res.itertuples():
     lines.append(f"  [{S8_IDS[r.model]}] {r.model}: n = {r.n}, OR = {r.or_:.2f} [{r.or_ci_low:.2f}, {r.or_ci_high:.2f}], "
                  f"{utils.fmt_p(r.p)}")
 print("\n".join(lines))
-utils.save_text("\n".join(lines), OUT / "15_gender_emotional_abuse.txt", FULL)
+(OUT / "15_gender_emotional_abuse.txt").write_text("\n".join(lines) + "\n", encoding="utf-8")

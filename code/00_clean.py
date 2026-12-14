@@ -1,9 +1,7 @@
 """
-00_clean.py: build the analysis dataset from the raw data.
+00_clean.py: build the analysis dataset from the public raw data.
 
-Reads data/raw_full.csv if it is present, otherwise data/raw_public.csv (673
-participant records in both; the public file keeps gender but leaves out age,
-sexual orientation, race, education and income). Writes
+Reads data/raw_public.csv (673 participant records) and writes
 data/derived/analysis_dataset.csv: the same records in the same order, plus
 exclusion flags and derived variables. Every other script reads that file.
 
@@ -32,24 +30,11 @@ import pandas as pd
 warnings.simplefilter("ignore", pd.errors.PerformanceWarning)
 
 REPO = Path(__file__).resolve().parents[1]
-FULL_FILE = REPO / "data" / "raw_full.csv"
-PUBLIC_FILE = REPO / "data" / "raw_public.csv"
-RAW_FILE = FULL_FILE if FULL_FILE.exists() else PUBLIC_FILE
+RAW_FILE = REPO / "data" / "raw_public.csv"
 OUT_FILE = REPO / "data" / "derived" / "analysis_dataset.csv"
 
 df = pd.read_csv(RAW_FILE, low_memory=False)
-# The full file has all 14 demographic columns; the public file has none of them.
-FULL_ONLY = ["age_years", "sexual_orientation", "education", "income"] + [f"race___{k}" for k in range(1, 11)]
-present = [c for c in FULL_ONLY if c in df.columns]
-assert len(present) in (0, len(FULL_ONLY)), (
-    f"{RAW_FILE.name} has only some of the demographic columns of the full data file: {present}")
-FULL = len(present) == len(FULL_ONLY)
-print(f"Reading {RAW_FILE.relative_to(REPO)} "
-      f"({'full data' if FULL else 'public data: no age, sexual orientation, race, education or income'})")
-assert len(df) == 673, f"Expected 673 records in {RAW_FILE.name}, found {len(df)}"
-if not FULL:
-    print("[public data] Using data/raw_public.csv: results that need age, sexual orientation, race, "
-          "education or income are checked or skipped, and their saved results in output/ are kept.")
+assert len(df) == 673, f"Expected 673 records in raw_public.csv, found {len(df)}"
 df["is_completed"] = df["is_completed"].astype(int).eq(1)
 
 # --- 1. Exclusion criteria ---
@@ -157,12 +142,11 @@ df["sample_buddhist"] = (df["sample"] == "buddhist").astype(int)
 
 # Cisgender heterosexual man: gender 1 = male (transgender male is a separate
 # code, 4) and sexual_orientation 1 = heterosexual. Missing if either item is
-# missing. Full data only.
-if FULL:
-    gn = pd.to_numeric(df["gender"], errors="coerce")
-    so = pd.to_numeric(df["sexual_orientation"], errors="coerce")
-    df["cis_hetero_male"] = ((gn == 1) & (so == 1)).astype(float)
-    df.loc[gn.isna() | so.isna(), "cis_hetero_male"] = np.nan
+# missing.
+gn = pd.to_numeric(df["gender"], errors="coerce")
+so = pd.to_numeric(df["sexual_orientation"], errors="coerce")
+df["cis_hetero_male"] = ((gn == 1) & (so == 1)).astype(float)
+df.loc[gn.isna() | so.isna(), "cis_hetero_male"] = np.nan
 
 # Forced choice, scenarios 1-4. sc{i}_choice: 1 = validating, 2 = challenging.
 # It is copied to sc{i}_raw_choice, the name the analysis scripts use.
@@ -183,21 +167,20 @@ for sc, ind in INDICATED.items():
 # Meditation-scenario outcome used in the Buddhist moderator models.
 df["sc3_chose_validating"] = df["sc3_is_val"]
 
-# Demographics used in the exploratory Firth models (full data only).
+# Demographics used in the exploratory Firth models.
 # Income codes 1-10 are kept as an ordinal scale; code 11 = "prefer not to
 # answer" is set to missing. Education codes 1-7 are an ordinal scale.
+inc = pd.to_numeric(df["income"], errors="coerce")
+df["income_ord"] = inc.where(inc.between(1, 10))
+df["education_ord"] = pd.to_numeric(df["education"], errors="coerce")
 # White only = selected White (option 1) and no other race/ethnicity option
 # among options 1-9. Hispanic/Latino (option 2) counts as another option.
 # Missing if no option was selected or "prefer not to answer" (option 10).
-if FULL:
-    inc = pd.to_numeric(df["income"], errors="coerce")
-    df["income_ord"] = inc.where(inc.between(1, 10))
-    df["education_ord"] = pd.to_numeric(df["education"], errors="coerce")
-    race_cols = [f"race___{k}" for k in range(1, 10)]
-    race = df[race_cols].apply(pd.to_numeric, errors="coerce").fillna(0)
-    df["white_only"] = ((race["race___1"] == 1) & (race.sum(axis=1) == 1)).astype(float)
-    no_race = (race.sum(axis=1) == 0) | (pd.to_numeric(df["race___10"], errors="coerce") == 1)
-    df.loc[no_race, "white_only"] = np.nan
+race_cols = [f"race___{k}" for k in range(1, 10)]
+race = df[race_cols].apply(pd.to_numeric, errors="coerce").fillna(0)
+df["white_only"] = ((race["race___1"] == 1) & (race.sum(axis=1) == 1)).astype(float)
+no_race = (race.sum(axis=1) == 0) | (pd.to_numeric(df["race___10"], errors="coerce") == 1)
+df.loc[no_race, "white_only"] = np.nan
 
 # Ratings. Each response (validating "val", challenging "clg") was rated 0-4
 # on helpfulness to a close friend or family member and on three empathy

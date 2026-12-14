@@ -2,5 +2,3 @@
 __pycache__/
 .DS_Store
 data/derived/
-# full data file (all demographics): not published, shared on request
-/data/raw_full.csv

@@ -40,7 +40,6 @@ def pct(k, n):
 # All 673 records: everyone who began the survey, including non-completers
 # and excluded people.
 df = utils.load_analysis_data()
-FULL = utils.full_data_available(df)
 
 SAMPLE_NAMES = {"representative": "General sample",
                 "clinicians": "Mental health specialist sample",
@@ -275,18 +274,14 @@ for i in range(1, 5):
 fc_cases = pd.DataFrame(fc_cases)
 n_people_missing_choice = fc_cases["participant_id"].nunique()
 max_per_person = int(fc_cases.groupby("participant_id").size().max())
+n_income_missing_gen = int(gen["income_ord"].isna().sum())
 say("[R-MISSING]         Missing forced choices, general sample:")
 say(fc_cases.to_string(index=False))
 say(f"                    -> {n_people_missing_choice} participants, at most {max_per_person} vignette each.")
-if FULL:
-    n_income_missing_gen = int(gen["income_ord"].isna().sum())
-    say(f"[R-MISSING]         Did not report household income: general sample {n_income_missing_gen}.")
-else:
-    utils.note_public(f"Household income count (R-MISSING): {utils.NEEDS_FULL_DATA}")
+say(f"[R-MISSING]         Did not report household income: general sample {n_income_missing_gen}.")
 record("R-MISSING", "general: participants missing a forced choice", n_people_missing_choice, 2)
 record("R-MISSING", "general: max vignettes missing per participant", max_per_person, 1)
-if FULL:
-    record("R-MISSING", "general: did not report household income", n_income_missing_gen, 13)
+record("R-MISSING", "general: did not report household income", n_income_missing_gen, 13)
 say("")
 
 # --- Counts behind the footnotes of Table S5 (sensitivity analyses) ---
@@ -315,8 +310,7 @@ record("R-EXC-a", "Table S5: opposite-author participants also meeting another c
 record("R-EXC-a", "Table S5: n retaining authorship-check failures", n_471, 471)
 
 # --- Save ---
-utils.save_or_check(pd.DataFrame(records), OUT / "01_sample_flow.csv", ["result_id", "quantity"], FULL,
-                    expected_rows=50)
-utils.save_text("\n".join(lines), OUT / "01_sample_flow.txt", FULL)
+pd.DataFrame(records).to_csv(OUT / "01_sample_flow.csv", index=False)
+(OUT / "01_sample_flow.txt").write_text("\n".join(lines) + "\n", encoding="utf-8")
 print(f"\nWrote {OUT / '01_sample_flow.csv'}, 01_sample_flow__exclusion_flow.csv, "
       f"01_sample_flow__criterion_a_by_label.csv, 01_sample_flow.txt")

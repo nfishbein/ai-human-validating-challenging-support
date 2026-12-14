@@ -34,27 +34,13 @@ Outputs:
 
 ## Data (`data/`)
 
-- **`raw_public.csv`**: This is the raw public dataset. We have removed variables that may have allowed participants to be reidentified (e.g., survey-platform IDs, timestamps, IP addresses, open-text responses). Variables used for screening (e.g., AI-generated text screen results based on open-text responses) are reported with 0/1 flags. Each row reflects one participant who began the survey (general sample n = 535, mental health specialist enriched sample n = 52, Buddhist enriched sample n = 86). We have retained both non-completers and excluded participants in this dataset to reproduce exclusion counts and sensitivity analyses. In an effort to maintain participant privacy, the only demographic variable included in this file is gender (see below).
+- **`raw_public.csv`**: This is the raw public dataset. We have removed variables that may have allowed participants to be reidentified (e.g., survey-platform IDs, timestamps, IP addresses, open-text responses). Variables used for screening (e.g., AI-generated text screen results based on open-text responses) are reported with 0/1 flags. Each row reflects one participant who began the survey (general sample n = 535, mental health specialist enriched sample n = 52, Buddhist enriched sample n = 86). We have retained both non-completers and excluded participants in this dataset to reproduce exclusion counts and sensitivity analyses.
 
-- **`codebook.csv`**: provides a description, values, and the original survey question for each variable in `raw_public.csv`, plus the demographic variables that are only in the full data file (marked as such).
+- **`codebook.csv`**: provides a description, values, and the original survey question for each variable in `raw_public.csv`.
 
 - **`codebook_derived.csv`**: every variable that `00_clean.py` adds (exclusion flags, outcome codings, composites), with how it is computed.
 
 - **`derived/analysis_dataset.csv`** (not included; created when you run `00_clean.py`): dataset used for all analyses. It is the result of running `00_clean.py` on `raw_public.csv` (exclusion criteria applied, derived variables added). It keeps all 673 records, including non-completers and excluded participants; the column `included` marks the analytic sample, and each script selects the participants it needs. All other scripts read this file. It can be loaded with `utils.load_analysis_data()`.
-
-### Public and full data
-
-To lower the risk of identifying participants, `raw_public.csv` keeps gender but leaves out age, sexual orientation, race and ethnicity, education, and income. These variables are available in the full data file, which can be provided on request from the corresponding authors (Nathan S. Fishbein and Daniel M. Low). With the public file, `run_all.py` reproduces every result except:
-
-- Table 1, apart from the gender rows, and the demographics reported in Methods (script 02)
-- the demographic balance checks other than gender, reported in the Table 1 legend (script 03)
-- the number of participants who did not report household income (script 01)
-- the multivariable Firth models: Table S6, and the largest correlation and VIF cited in the Table S7 note (script 14)
-- the two adjusted rows of Table S8, for race and for sexual orientation (script 15)
-
-Two further values are not in either data file (see `results_map.csv` below).
-
-The saved results for these in `output/` come from the full data. With the public file, the scripts recompute what they can, check it against those saved results, and leave the saved files unchanged; `run_all.py` prints a `[public data]` note for each. Because of this, don't delete `output/` before running: everything else in it is regenerated, but these full-data results cannot be recreated from the public file. To run with the full file, save it as `data/raw_full.csv`, and `00_clean.py` will use it automatically.
 
 ## Scripts and where their results appear
 
@@ -100,7 +86,7 @@ Scripts are numbered in manuscript order. Each script writes its results to `out
 
 ## `results_map.csv`
 
-This .csv reports each result and provides a description, its location in the manuscript, which data file it needs (`data_needed`), and points to the script that reproduces it. Two values are not in either data file because the variables behind them were removed: the average completion time and the number of specialists with a mental health-related graduate degree.
+This .csv reports each result and provides a description, its location in the manuscript, and points to the script that reproduces it. Two values cannot be reproduced from the public data because the variables behind them were removed: the average completion time and the number of specialists with a mental health-related graduate degree.
 
 ## Software
 
@@ -125,4 +111,4 @@ Fishbein, N. S., Klein, A., Boccagno, C., Kass, M., Jones, G., Nock, M. K., & Lo
 
 ## License
 
-The code is released under the MIT License (see `LICENSE`). The public data (`data/raw_public.csv`) and codebooks are released under the [Creative Commons Attribution 4.0 International License (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/). The full data file is not covered by this license and is shared on request.
+The code is released under the MIT License (see `LICENSE`). The public data (`data/raw_public.csv`) and codebooks are released under the [Creative Commons Attribution 4.0 International License (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/).
