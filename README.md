@@ -88,7 +88,7 @@ Scripts are numbered in manuscript order. Each script writes its results to `out
 
 ## A few notes
 
-**Code names.** In the data and code, the general sample is `sample == "representative"`, the mental health specialist enriched sample is `"clinicians"`, and the Buddhist enriched sample is `"buddhist"`. The variable for authorship label is `framing_human` (0 = AI psychotherapist label, 1 = human psychotherapist label). Columns ending in `_appropriate` mark whether the participant chose the clinician-preferred response.
+**Variable names.** In the data and code, the general sample is `sample == "representative"`, the mental health specialist enriched sample is `"clinicians"`, and the Buddhist enriched sample is `"buddhist"`. The variable for authorship label is `framing_human` (0 = AI psychotherapist label, 1 = human psychotherapist label). Columns ending in `_appropriate` mark whether the participant chose the clinician-preferred response.
 
 **One-tailed and two-tailed P.** Where a test has a predicted direction, the output CSVs give both a one-tailed p_bh (most often used in the main text) and a two-tailed p_bh_two_sided (most often used in the supplement tables).
 
